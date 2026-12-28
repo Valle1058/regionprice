@@ -1660,228 +1660,6 @@ window.GAMES_DATA = [
     ]
   },
   {
-    "appid": 5275590,
-    "title": "Dirt Town",
-    "genre": "Indie",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1797984112",
-    "emoji": "🎨",
-    "color": "#f472b6",
-    "base": 24.49,
-    "disc": -53,
-    "countries": [
-      {
-        "code": "ZA",
-        "price": 11.59,
-        "localPrice": 219.99,
-        "currency": "ZAR",
-        "discount": 0,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 11.59
-          }
-        ]
-      },
-      {
-        "code": "ID",
-        "price": 11.77,
-        "localPrice": 231999,
-        "currency": "IDR",
-        "discount": 0,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 11.77
-          }
-        ]
-      },
-      {
-        "code": "PH",
-        "price": 11.95,
-        "localPrice": 819,
-        "currency": "PHP",
-        "discount": 0,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 11.95
-          }
-        ]
-      },
-      {
-        "code": "UA",
-        "price": 12.07,
-        "localPrice": 580,
-        "currency": "UAH",
-        "discount": 0,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 12.07
-          }
-        ]
-      },
-      {
-        "code": "AR",
-        "price": 12.14,
-        "localPrice": 12.99,
-        "currency": "USD",
-        "discount": 0,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 12.14
-          }
-        ]
-      },
-      {
-        "code": "VN",
-        "price": 12.26,
-        "localPrice": 340000,
-        "currency": "VND",
-        "discount": 0,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 12.26
-          }
-        ]
-      },
-      {
-        "code": "KZ",
-        "price": 12.99,
-        "localPrice": 6340,
-        "currency": "KZT",
-        "discount": 0,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 12.99
-          }
-        ]
-      },
-      {
-        "code": "IN",
-        "price": 13.07,
-        "localPrice": 1299,
-        "currency": "INR",
-        "discount": 0,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 13.07
-          }
-        ]
-      },
-      {
-        "code": "TR",
-        "price": 13.08,
-        "localPrice": 13.99,
-        "currency": "USD",
-        "discount": 0,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 13.08
-          }
-        ]
-      },
-      {
-        "code": "BR",
-        "price": 13.23,
-        "localPrice": 79.99,
-        "currency": "BRL",
-        "discount": 0,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 13.23
-          }
-        ]
-      },
-      {
-        "code": "CL",
-        "price": 15.21,
-        "localPrice": 16499,
-        "currency": "CLP",
-        "discount": 0,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 15.21
-          }
-        ]
-      },
-      {
-        "code": "CO",
-        "price": 15.39,
-        "localPrice": 55999,
-        "currency": "COP",
-        "discount": 0,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 15.39
-          }
-        ]
-      },
-      {
-        "code": "PL",
-        "price": 22.59,
-        "localPrice": 99.99,
-        "currency": "PLN",
-        "discount": 0,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 22.59
-          }
-        ]
-      },
-      {
-        "code": "US",
-        "price": 23.36,
-        "localPrice": 24.99,
-        "currency": "USD",
-        "discount": 0,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 23.36
-          }
-        ]
-      },
-      {
-        "code": "DE",
-        "price": 24.49,
-        "localPrice": 24.49,
-        "currency": "EUR",
-        "discount": 0,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 24.49
-          }
-        ]
-      }
-    ]
-  },
-  {
     "appid": 1245620,
     "title": "ELDEN RING",
     "genre": "Action",
@@ -3489,222 +3267,444 @@ window.GAMES_DATA = [
     ]
   },
   {
-    "appid": 1086940,
-    "title": "Baldur's Gate 3",
-    "genre": "Abenteuer",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
-    "emoji": "🗺️",
-    "color": "#ffd166",
-    "base": 38.99,
-    "disc": -69,
+    "appid": 1144200,
+    "title": "Ready or Not",
+    "genre": "Action",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/2b44644b033a996a9efb95051bb01809215d0d23/header.jpg?t=1796328284",
+    "emoji": "🎯",
+    "color": "#4f8cff",
+    "base": 19.99,
+    "disc": -74,
     "countries": [
       {
-        "code": "UA",
-        "price": 12.16,
-        "localPrice": 584,
-        "currency": "UAH",
-        "discount": 35,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 12.16
-          }
-        ]
-      },
-      {
-        "code": "KZ",
-        "price": 18.64,
-        "localPrice": 9100,
-        "currency": "KZT",
-        "discount": 35,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 18.64
-          }
-        ]
-      },
-      {
-        "code": "IN",
-        "price": 19.61,
-        "localPrice": 1949,
-        "currency": "INR",
-        "discount": 35,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 19.61
-          }
-        ]
-      },
-      {
-        "code": "TR",
-        "price": 21.26,
-        "localPrice": 22.74,
-        "currency": "USD",
-        "discount": 35,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 21.26
-          }
-        ]
-      },
-      {
-        "code": "AR",
-        "price": 21.26,
-        "localPrice": 22.74,
-        "currency": "USD",
-        "discount": 35,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 21.26
-          }
-        ]
-      },
-      {
-        "code": "BR",
-        "price": 21.51,
-        "localPrice": 129.99,
-        "currency": "BRL",
-        "discount": 35,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 21.51
-          }
-        ]
-      },
-      {
         "code": "ID",
-        "price": 23.08,
-        "localPrice": 454999,
+        "price": 5.19,
+        "localPrice": 102399,
         "currency": "IDR",
-        "discount": 35,
+        "discount": 60,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 23.08
+            "p": 5.19
           }
         ]
       },
       {
         "code": "VN",
-        "price": 23.2,
-        "localPrice": 643500,
+        "price": 5.75,
+        "localPrice": 159500,
         "currency": "VND",
-        "discount": 35,
+        "discount": 60,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 23.2
-          }
-        ]
-      },
-      {
-        "code": "CL",
-        "price": 23.97,
-        "localPrice": 25999,
-        "currency": "CLP",
-        "discount": 35,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 23.97
+            "p": 5.75
           }
         ]
       },
       {
         "code": "PH",
-        "price": 24.65,
-        "localPrice": 1689.35,
+        "price": 5.84,
+        "localPrice": 400,
         "currency": "PHP",
-        "discount": 35,
+        "discount": 60,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 24.65
-          }
-        ]
-      },
-      {
-        "code": "ZA",
-        "price": 27.36,
-        "localPrice": 519.35,
-        "currency": "ZAR",
-        "discount": 35,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 27.36
+            "p": 5.84
           }
         ]
       },
       {
         "code": "CO",
-        "price": 35.54,
-        "localPrice": 129350,
+        "price": 7.14,
+        "localPrice": 26000,
         "currency": "COP",
-        "discount": 35,
+        "discount": 60,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 35.54
+            "p": 7.14
           }
         ]
       },
       {
-        "code": "US",
-        "price": 36.45,
-        "localPrice": 38.99,
-        "currency": "USD",
-        "discount": 35,
+        "code": "IN",
+        "price": 8.03,
+        "localPrice": 798,
+        "currency": "INR",
+        "discount": 60,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 36.45
+            "p": 8.03
+          }
+        ]
+      },
+      {
+        "code": "BR",
+        "price": 8.73,
+        "localPrice": 52.79,
+        "currency": "BRL",
+        "discount": 60,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 8.73
+          }
+        ]
+      },
+      {
+        "code": "CL",
+        "price": 8.78,
+        "localPrice": 9520,
+        "currency": "CLP",
+        "discount": 60,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 8.78
+          }
+        ]
+      },
+      {
+        "code": "KZ",
+        "price": 9.75,
+        "localPrice": 4760,
+        "currency": "KZT",
+        "discount": 60,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 9.75
+          }
+        ]
+      },
+      {
+        "code": "UA",
+        "price": 9.99,
+        "localPrice": 480,
+        "currency": "UAH",
+        "discount": 60,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 9.99
+          }
+        ]
+      },
+      {
+        "code": "ZA",
+        "price": 10.3,
+        "localPrice": 195.6,
+        "currency": "ZAR",
+        "discount": 60,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 10.3
+          }
+        ]
+      },
+      {
+        "code": "TR",
+        "price": 10.83,
+        "localPrice": 11.59,
+        "currency": "USD",
+        "discount": 60,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 10.83
+          }
+        ]
+      },
+      {
+        "code": "AR",
+        "price": 12.33,
+        "localPrice": 13.19,
+        "currency": "USD",
+        "discount": 60,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 12.33
           }
         ]
       },
       {
         "code": "PL",
-        "price": 36.56,
-        "localPrice": 161.85,
+        "price": 15.36,
+        "localPrice": 67.99,
         "currency": "PLN",
-        "discount": 35,
+        "discount": 60,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 36.56
+            "p": 15.36
+          }
+        ]
+      },
+      {
+        "code": "US",
+        "price": 18.69,
+        "localPrice": 19.99,
+        "currency": "USD",
+        "discount": 60,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 18.69
           }
         ]
       },
       {
         "code": "DE",
-        "price": 38.99,
-        "localPrice": 38.99,
+        "price": 19.99,
+        "localPrice": 19.99,
         "currency": "EUR",
-        "discount": 35,
+        "discount": 60,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 38.99
+            "p": 19.99
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "appid": 5275590,
+    "title": "Dirt Town",
+    "genre": "Indie",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1797984112",
+    "emoji": "🎨",
+    "color": "#f472b6",
+    "base": 24.49,
+    "disc": -53,
+    "countries": [
+      {
+        "code": "ZA",
+        "price": 11.59,
+        "localPrice": 219.99,
+        "currency": "ZAR",
+        "discount": 0,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 11.59
+          }
+        ]
+      },
+      {
+        "code": "ID",
+        "price": 11.77,
+        "localPrice": 231999,
+        "currency": "IDR",
+        "discount": 0,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 11.77
+          }
+        ]
+      },
+      {
+        "code": "PH",
+        "price": 11.95,
+        "localPrice": 819,
+        "currency": "PHP",
+        "discount": 0,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 11.95
+          }
+        ]
+      },
+      {
+        "code": "UA",
+        "price": 12.07,
+        "localPrice": 580,
+        "currency": "UAH",
+        "discount": 0,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 12.07
+          }
+        ]
+      },
+      {
+        "code": "AR",
+        "price": 12.14,
+        "localPrice": 12.99,
+        "currency": "USD",
+        "discount": 0,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 12.14
+          }
+        ]
+      },
+      {
+        "code": "VN",
+        "price": 12.26,
+        "localPrice": 340000,
+        "currency": "VND",
+        "discount": 0,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 12.26
+          }
+        ]
+      },
+      {
+        "code": "KZ",
+        "price": 12.99,
+        "localPrice": 6340,
+        "currency": "KZT",
+        "discount": 0,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 12.99
+          }
+        ]
+      },
+      {
+        "code": "IN",
+        "price": 13.07,
+        "localPrice": 1299,
+        "currency": "INR",
+        "discount": 0,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 13.07
+          }
+        ]
+      },
+      {
+        "code": "TR",
+        "price": 13.08,
+        "localPrice": 13.99,
+        "currency": "USD",
+        "discount": 0,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 13.08
+          }
+        ]
+      },
+      {
+        "code": "BR",
+        "price": 13.23,
+        "localPrice": 79.99,
+        "currency": "BRL",
+        "discount": 0,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 13.23
+          }
+        ]
+      },
+      {
+        "code": "CL",
+        "price": 15.21,
+        "localPrice": 16499,
+        "currency": "CLP",
+        "discount": 0,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 15.21
+          }
+        ]
+      },
+      {
+        "code": "CO",
+        "price": 15.39,
+        "localPrice": 55999,
+        "currency": "COP",
+        "discount": 0,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 15.39
+          }
+        ]
+      },
+      {
+        "code": "PL",
+        "price": 22.59,
+        "localPrice": 99.99,
+        "currency": "PLN",
+        "discount": 0,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 22.59
+          }
+        ]
+      },
+      {
+        "code": "US",
+        "price": 23.36,
+        "localPrice": 24.99,
+        "currency": "USD",
+        "discount": 0,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 23.36
+          }
+        ]
+      },
+      {
+        "code": "DE",
+        "price": 24.49,
+        "localPrice": 24.49,
+        "currency": "EUR",
+        "discount": 0,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 24.49
           }
         ]
       }
@@ -3933,228 +3933,6 @@ window.GAMES_DATA = [
     ]
   },
   {
-    "appid": 1144200,
-    "title": "Ready or Not",
-    "genre": "Action",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/2b44644b033a996a9efb95051bb01809215d0d23/header.jpg?t=1796328284",
-    "emoji": "🎯",
-    "color": "#4f8cff",
-    "base": 19.99,
-    "disc": -74,
-    "countries": [
-      {
-        "code": "ID",
-        "price": 5.19,
-        "localPrice": 102399,
-        "currency": "IDR",
-        "discount": 60,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 5.19
-          }
-        ]
-      },
-      {
-        "code": "VN",
-        "price": 5.75,
-        "localPrice": 159500,
-        "currency": "VND",
-        "discount": 60,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 5.75
-          }
-        ]
-      },
-      {
-        "code": "PH",
-        "price": 5.84,
-        "localPrice": 400,
-        "currency": "PHP",
-        "discount": 60,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 5.84
-          }
-        ]
-      },
-      {
-        "code": "CO",
-        "price": 7.14,
-        "localPrice": 26000,
-        "currency": "COP",
-        "discount": 60,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 7.14
-          }
-        ]
-      },
-      {
-        "code": "IN",
-        "price": 8.03,
-        "localPrice": 798,
-        "currency": "INR",
-        "discount": 60,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 8.03
-          }
-        ]
-      },
-      {
-        "code": "BR",
-        "price": 8.73,
-        "localPrice": 52.79,
-        "currency": "BRL",
-        "discount": 60,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 8.73
-          }
-        ]
-      },
-      {
-        "code": "CL",
-        "price": 8.78,
-        "localPrice": 9520,
-        "currency": "CLP",
-        "discount": 60,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 8.78
-          }
-        ]
-      },
-      {
-        "code": "KZ",
-        "price": 9.75,
-        "localPrice": 4760,
-        "currency": "KZT",
-        "discount": 60,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 9.75
-          }
-        ]
-      },
-      {
-        "code": "UA",
-        "price": 9.99,
-        "localPrice": 480,
-        "currency": "UAH",
-        "discount": 60,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 9.99
-          }
-        ]
-      },
-      {
-        "code": "ZA",
-        "price": 10.3,
-        "localPrice": 195.6,
-        "currency": "ZAR",
-        "discount": 60,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 10.3
-          }
-        ]
-      },
-      {
-        "code": "TR",
-        "price": 10.83,
-        "localPrice": 11.59,
-        "currency": "USD",
-        "discount": 60,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 10.83
-          }
-        ]
-      },
-      {
-        "code": "AR",
-        "price": 12.33,
-        "localPrice": 13.19,
-        "currency": "USD",
-        "discount": 60,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 12.33
-          }
-        ]
-      },
-      {
-        "code": "PL",
-        "price": 15.36,
-        "localPrice": 67.99,
-        "currency": "PLN",
-        "discount": 60,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 15.36
-          }
-        ]
-      },
-      {
-        "code": "US",
-        "price": 18.69,
-        "localPrice": 19.99,
-        "currency": "USD",
-        "discount": 60,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 18.69
-          }
-        ]
-      },
-      {
-        "code": "DE",
-        "price": 19.99,
-        "localPrice": 19.99,
-        "currency": "EUR",
-        "discount": 60,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 19.99
-          }
-        ]
-      }
-    ]
-  },
-  {
     "appid": 1149460,
     "title": "ICARUS",
     "genre": "Action",
@@ -4377,6 +4155,634 @@ window.GAMES_DATA = [
     ]
   },
   {
+    "appid": 3274580,
+    "title": "Anno 117: Pax Romana",
+    "genre": "Simulationen",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3274580/88dbcce1c7630e2d4334fa25e835968e57e0ebfe/header.jpg?t=1793873126",
+    "emoji": "🎮",
+    "color": "#ffd166",
+    "base": 39.55,
+    "disc": -48,
+    "countries": [
+      {
+        "code": "ID",
+        "price": 20.66,
+        "localPrice": 407400,
+        "currency": "IDR",
+        "discount": 40,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 20.66
+          }
+        ]
+      },
+      {
+        "code": "PH",
+        "price": 21,
+        "localPrice": 1439.4,
+        "currency": "PHP",
+        "discount": 40,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 21
+          }
+        ]
+      },
+      {
+        "code": "VN",
+        "price": 21.42,
+        "localPrice": 594000,
+        "currency": "VND",
+        "discount": 40,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 21.42
+          }
+        ]
+      },
+      {
+        "code": "UA",
+        "price": 21.46,
+        "localPrice": 1031,
+        "currency": "UAH",
+        "discount": 40,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 21.46
+          }
+        ]
+      },
+      {
+        "code": "IN",
+        "price": 25.35,
+        "localPrice": 2519,
+        "currency": "INR",
+        "discount": 40,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 25.35
+          }
+        ]
+      },
+      {
+        "code": "TR",
+        "price": 26.91,
+        "localPrice": 28.79,
+        "currency": "USD",
+        "discount": 40,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 26.91
+          }
+        ]
+      },
+      {
+        "code": "AR",
+        "price": 26.91,
+        "localPrice": 28.79,
+        "currency": "USD",
+        "discount": 40,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 26.91
+          }
+        ]
+      },
+      {
+        "code": "KZ",
+        "price": 27.66,
+        "localPrice": 13499,
+        "currency": "KZT",
+        "discount": 40,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 27.66
+          }
+        ]
+      },
+      {
+        "code": "BR",
+        "price": 29.78,
+        "localPrice": 179.99,
+        "currency": "BRL",
+        "discount": 40,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 29.78
+          }
+        ]
+      },
+      {
+        "code": "CL",
+        "price": 29.87,
+        "localPrice": 32399,
+        "currency": "CLP",
+        "discount": 40,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 29.87
+          }
+        ]
+      },
+      {
+        "code": "US",
+        "price": 33.64,
+        "localPrice": 35.99,
+        "currency": "USD",
+        "discount": 40,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 33.64
+          }
+        ]
+      },
+      {
+        "code": "PL",
+        "price": 33.87,
+        "localPrice": 149.94,
+        "currency": "PLN",
+        "discount": 40,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 33.87
+          }
+        ]
+      },
+      {
+        "code": "ZA",
+        "price": 34.1,
+        "localPrice": 647.4,
+        "currency": "ZAR",
+        "discount": 40,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 34.1
+          }
+        ]
+      },
+      {
+        "code": "DE",
+        "price": 35.99,
+        "localPrice": 35.99,
+        "currency": "EUR",
+        "discount": 40,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 35.99
+          }
+        ]
+      },
+      {
+        "code": "CO",
+        "price": 39.55,
+        "localPrice": 143940,
+        "currency": "COP",
+        "discount": 40,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 39.55
+          }
+        ]
+      }
+    ],
+    "editions": [
+      {
+        "id": 1160203,
+        "name": "Anno 117: Pax Romana",
+        "countries": [
+          {
+            "code": "ID",
+            "price": 20.66,
+            "localPrice": 407400,
+            "currency": "IDR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 20.66
+              }
+            ]
+          },
+          {
+            "code": "PH",
+            "price": 21,
+            "localPrice": 1439.4,
+            "currency": "PHP",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 21
+              }
+            ]
+          },
+          {
+            "code": "VN",
+            "price": 21.42,
+            "localPrice": 594000,
+            "currency": "VND",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 21.42
+              }
+            ]
+          },
+          {
+            "code": "UA",
+            "price": 21.46,
+            "localPrice": 1031,
+            "currency": "UAH",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 21.46
+              }
+            ]
+          },
+          {
+            "code": "IN",
+            "price": 25.35,
+            "localPrice": 2519,
+            "currency": "INR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 25.35
+              }
+            ]
+          },
+          {
+            "code": "TR",
+            "price": 26.91,
+            "localPrice": 28.79,
+            "currency": "USD",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 26.91
+              }
+            ]
+          },
+          {
+            "code": "AR",
+            "price": 26.91,
+            "localPrice": 28.79,
+            "currency": "USD",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 26.91
+              }
+            ]
+          },
+          {
+            "code": "KZ",
+            "price": 27.66,
+            "localPrice": 13499,
+            "currency": "KZT",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 27.66
+              }
+            ]
+          },
+          {
+            "code": "BR",
+            "price": 29.78,
+            "localPrice": 179.99,
+            "currency": "BRL",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 29.78
+              }
+            ]
+          },
+          {
+            "code": "CL",
+            "price": 29.87,
+            "localPrice": 32399,
+            "currency": "CLP",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 29.87
+              }
+            ]
+          },
+          {
+            "code": "US",
+            "price": 33.64,
+            "localPrice": 35.99,
+            "currency": "USD",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 33.64
+              }
+            ]
+          },
+          {
+            "code": "PL",
+            "price": 33.87,
+            "localPrice": 149.94,
+            "currency": "PLN",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 33.87
+              }
+            ]
+          },
+          {
+            "code": "ZA",
+            "price": 34.1,
+            "localPrice": 647.4,
+            "currency": "ZAR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 34.1
+              }
+            ]
+          },
+          {
+            "code": "DE",
+            "price": 35.99,
+            "localPrice": 35.99,
+            "currency": "EUR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 35.99
+              }
+            ]
+          },
+          {
+            "code": "CO",
+            "price": 39.55,
+            "localPrice": 143940,
+            "currency": "COP",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 39.55
+              }
+            ]
+          }
+        ],
+        "label": "Standard"
+      },
+      {
+        "id": 1458621,
+        "name": "Anno 117: Pax Romana Gold Edition",
+        "countries": [
+          {
+            "code": "ID",
+            "price": 31.62,
+            "localPrice": 623400,
+            "currency": "IDR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 31.62
+              }
+            ]
+          },
+          {
+            "code": "VN",
+            "price": 32.23,
+            "localPrice": 894000,
+            "currency": "VND",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 32.23
+              }
+            ]
+          },
+          {
+            "code": "PH",
+            "price": 32.39,
+            "localPrice": 2219.4,
+            "currency": "PHP",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 32.39
+              }
+            ]
+          },
+          {
+            "code": "UA",
+            "price": 32.45,
+            "localPrice": 1559,
+            "currency": "UAH",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 32.45
+              }
+            ]
+          },
+          {
+            "code": "IN",
+            "price": 38.03,
+            "localPrice": 3779,
+            "currency": "INR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 38.03
+              }
+            ]
+          },
+          {
+            "code": "TR",
+            "price": 40.37,
+            "localPrice": 43.19,
+            "currency": "USD",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 40.37
+              }
+            ]
+          },
+          {
+            "code": "AR",
+            "price": 40.37,
+            "localPrice": 43.19,
+            "currency": "USD",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 40.37
+              }
+            ]
+          },
+          {
+            "code": "KZ",
+            "price": 41.79,
+            "localPrice": 20399,
+            "currency": "KZT",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 41.79
+              }
+            ]
+          },
+          {
+            "code": "BR",
+            "price": 44.67,
+            "localPrice": 269.99,
+            "currency": "BRL",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 44.67
+              }
+            ]
+          },
+          {
+            "code": "CL",
+            "price": 44.8,
+            "localPrice": 48599,
+            "currency": "CLP",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 44.8
+              }
+            ]
+          },
+          {
+            "code": "PL",
+            "price": 48.78,
+            "localPrice": 215.94,
+            "currency": "PLN",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 48.78
+              }
+            ]
+          },
+          {
+            "code": "US",
+            "price": 50.47,
+            "localPrice": 53.99,
+            "currency": "USD",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 50.47
+              }
+            ]
+          },
+          {
+            "code": "ZA",
+            "price": 50.85,
+            "localPrice": 965.4,
+            "currency": "ZAR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 50.85
+              }
+            ]
+          },
+          {
+            "code": "DE",
+            "price": 53.99,
+            "localPrice": 53.99,
+            "currency": "EUR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 53.99
+              }
+            ]
+          },
+          {
+            "code": "CO",
+            "price": 59.33,
+            "localPrice": 215940,
+            "currency": "COP",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 59.33
+              }
+            ]
+          }
+        ],
+        "label": "Gold Edition"
+      }
+    ]
+  },
+  {
     "appid": 1172710,
     "title": "Dune: Awakening",
     "genre": "Action",
@@ -4593,6 +4999,450 @@ window.GAMES_DATA = [
           {
             "s": "Steam",
             "p": 24.99
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "appid": 3932890,
+    "title": "Escape from Tarkov",
+    "genre": "Action",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/388b9e19a2d0f6acda6a5c7b5b417682fab1abdf/header.jpg?t=1798454994",
+    "emoji": "🎯",
+    "color": "#36d399",
+    "base": 37.49,
+    "disc": -67,
+    "countries": [
+      {
+        "code": "ID",
+        "price": 12.36,
+        "localPrice": 243749,
+        "currency": "IDR",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 12.36
+          }
+        ]
+      },
+      {
+        "code": "PH",
+        "price": 12.59,
+        "localPrice": 862.5,
+        "currency": "PHP",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 12.59
+          }
+        ]
+      },
+      {
+        "code": "CL",
+        "price": 13.14,
+        "localPrice": 14250,
+        "currency": "CLP",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 13.14
+          }
+        ]
+      },
+      {
+        "code": "IN",
+        "price": 13.44,
+        "localPrice": 1335,
+        "currency": "INR",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 13.44
+          }
+        ]
+      },
+      {
+        "code": "TR",
+        "price": 14.01,
+        "localPrice": 14.99,
+        "currency": "USD",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 14.01
+          }
+        ]
+      },
+      {
+        "code": "AR",
+        "price": 14.01,
+        "localPrice": 14.99,
+        "currency": "USD",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 14.01
+          }
+        ]
+      },
+      {
+        "code": "VN",
+        "price": 14.19,
+        "localPrice": 393500,
+        "currency": "VND",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 14.19
+          }
+        ]
+      },
+      {
+        "code": "BR",
+        "price": 14.27,
+        "localPrice": 86.25,
+        "currency": "BRL",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 14.27
+          }
+        ]
+      },
+      {
+        "code": "KZ",
+        "price": 16.13,
+        "localPrice": 7875,
+        "currency": "KZT",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 16.13
+          }
+        ]
+      },
+      {
+        "code": "CO",
+        "price": 16.18,
+        "localPrice": 58875,
+        "currency": "COP",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 16.18
+          }
+        ]
+      },
+      {
+        "code": "UA",
+        "price": 31.99,
+        "localPrice": 1537,
+        "currency": "UAH",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 31.99
+          }
+        ]
+      },
+      {
+        "code": "ZA",
+        "price": 33.78,
+        "localPrice": 641.25,
+        "currency": "ZAR",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 33.78
+          }
+        ]
+      },
+      {
+        "code": "US",
+        "price": 35.04,
+        "localPrice": 37.49,
+        "currency": "USD",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 35.04
+          }
+        ]
+      },
+      {
+        "code": "PL",
+        "price": 36.09,
+        "localPrice": 159.74,
+        "currency": "PLN",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 36.09
+          }
+        ]
+      },
+      {
+        "code": "DE",
+        "price": 37.49,
+        "localPrice": 37.49,
+        "currency": "EUR",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 37.49
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "appid": 5335510,
+    "title": "Moon Sweepers",
+    "genre": "Action",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/92148a3acf42721ec2e3fc3791b958d60f8686b9/header_alt_assets_0.jpg?t=1797545746",
+    "emoji": "🎯",
+    "color": "#f472b6",
+    "base": 7.19,
+    "disc": -52,
+    "countries": [
+      {
+        "code": "ID",
+        "price": 3.47,
+        "localPrice": 68399,
+        "currency": "IDR",
+        "discount": 20,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 3.47
+          }
+        ]
+      },
+      {
+        "code": "PH",
+        "price": 3.49,
+        "localPrice": 239.2,
+        "currency": "PHP",
+        "discount": 20,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 3.49
+          }
+        ]
+      },
+      {
+        "code": "UA",
+        "price": 3.5,
+        "localPrice": 168,
+        "currency": "UAH",
+        "discount": 20,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 3.5
+          }
+        ]
+      },
+      {
+        "code": "IN",
+        "price": 3.77,
+        "localPrice": 375,
+        "currency": "INR",
+        "discount": 20,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 3.77
+          }
+        ]
+      },
+      {
+        "code": "VN",
+        "price": 3.93,
+        "localPrice": 109000,
+        "currency": "VND",
+        "discount": 20,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 3.93
+          }
+        ]
+      },
+      {
+        "code": "ZA",
+        "price": 4,
+        "localPrice": 75.99,
+        "currency": "ZAR",
+        "discount": 20,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 4
+          }
+        ]
+      },
+      {
+        "code": "TR",
+        "price": 4.33,
+        "localPrice": 4.63,
+        "currency": "USD",
+        "discount": 20,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 4.33
+          }
+        ]
+      },
+      {
+        "code": "AR",
+        "price": 4.33,
+        "localPrice": 4.63,
+        "currency": "USD",
+        "discount": 20,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 4.33
+          }
+        ]
+      },
+      {
+        "code": "CL",
+        "price": 4.42,
+        "localPrice": 4799,
+        "currency": "CLP",
+        "discount": 20,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 4.42
+          }
+        ]
+      },
+      {
+        "code": "BR",
+        "price": 4.5,
+        "localPrice": 27.19,
+        "currency": "BRL",
+        "discount": 20,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 4.5
+          }
+        ]
+      },
+      {
+        "code": "KZ",
+        "price": 4.69,
+        "localPrice": 2288,
+        "currency": "KZT",
+        "discount": 20,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 4.69
+          }
+        ]
+      },
+      {
+        "code": "CO",
+        "price": 5.38,
+        "localPrice": 19599,
+        "currency": "COP",
+        "discount": 20,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 5.38
+          }
+        ]
+      },
+      {
+        "code": "US",
+        "price": 6.72,
+        "localPrice": 7.19,
+        "currency": "USD",
+        "discount": 20,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 6.72
+          }
+        ]
+      },
+      {
+        "code": "PL",
+        "price": 6.87,
+        "localPrice": 30.39,
+        "currency": "PLN",
+        "discount": 20,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 6.87
+          }
+        ]
+      },
+      {
+        "code": "DE",
+        "price": 7.19,
+        "localPrice": 7.19,
+        "currency": "EUR",
+        "discount": 20,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 7.19
           }
         ]
       }
@@ -5227,222 +6077,222 @@ window.GAMES_DATA = [
     ]
   },
   {
-    "appid": 5335510,
-    "title": "Moon Sweepers",
+    "appid": 2406770,
+    "title": "Bodycam",
     "genre": "Action",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/92148a3acf42721ec2e3fc3791b958d60f8686b9/header_alt_assets_0.jpg?t=1797545746",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
     "emoji": "🎯",
-    "color": "#f472b6",
-    "base": 7.19,
-    "disc": -52,
+    "color": "#36d399",
+    "base": 27.45,
+    "disc": -61,
     "countries": [
       {
         "code": "ID",
-        "price": 3.47,
-        "localPrice": 68399,
+        "price": 10.84,
+        "localPrice": 213749,
         "currency": "IDR",
-        "discount": 20,
+        "discount": 25,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 3.47
-          }
-        ]
-      },
-      {
-        "code": "PH",
-        "price": 3.49,
-        "localPrice": 239.2,
-        "currency": "PHP",
-        "discount": 20,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 3.49
+            "p": 10.84
           }
         ]
       },
       {
         "code": "UA",
-        "price": 3.5,
-        "localPrice": 168,
+        "price": 10.93,
+        "localPrice": 525,
         "currency": "UAH",
-        "discount": 20,
+        "discount": 25,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 3.5
+            "p": 10.93
           }
         ]
       },
       {
         "code": "IN",
-        "price": 3.77,
-        "localPrice": 375,
+        "price": 11.32,
+        "localPrice": 1125,
         "currency": "INR",
-        "discount": 20,
+        "discount": 25,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 3.77
+            "p": 11.32
+          }
+        ]
+      },
+      {
+        "code": "PH",
+        "price": 11.49,
+        "localPrice": 787.5,
+        "currency": "PHP",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 11.49
           }
         ]
       },
       {
         "code": "VN",
-        "price": 3.93,
-        "localPrice": 109000,
+        "price": 12.02,
+        "localPrice": 333500,
         "currency": "VND",
-        "discount": 20,
+        "discount": 25,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 3.93
+            "p": 12.02
           }
         ]
       },
       {
         "code": "ZA",
-        "price": 4,
-        "localPrice": 75.99,
+        "price": 12.44,
+        "localPrice": 236.25,
         "currency": "ZAR",
-        "discount": 20,
+        "discount": 25,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 4
-          }
-        ]
-      },
-      {
-        "code": "TR",
-        "price": 4.33,
-        "localPrice": 4.63,
-        "currency": "USD",
-        "discount": 20,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 4.33
-          }
-        ]
-      },
-      {
-        "code": "AR",
-        "price": 4.33,
-        "localPrice": 4.63,
-        "currency": "USD",
-        "discount": 20,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 4.33
+            "p": 12.44
           }
         ]
       },
       {
         "code": "CL",
-        "price": 4.42,
-        "localPrice": 4799,
+        "price": 12.45,
+        "localPrice": 13500,
         "currency": "CLP",
-        "discount": 20,
+        "discount": 25,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 4.42
+            "p": 12.45
+          }
+        ]
+      },
+      {
+        "code": "TR",
+        "price": 12.61,
+        "localPrice": 13.49,
+        "currency": "USD",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 12.61
+          }
+        ]
+      },
+      {
+        "code": "AR",
+        "price": 12.61,
+        "localPrice": 13.49,
+        "currency": "USD",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 12.61
           }
         ]
       },
       {
         "code": "BR",
-        "price": 4.5,
-        "localPrice": 27.19,
+        "price": 12.66,
+        "localPrice": 76.49,
         "currency": "BRL",
-        "discount": 20,
+        "discount": 25,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 4.5
+            "p": 12.66
           }
         ]
       },
       {
         "code": "KZ",
-        "price": 4.69,
-        "localPrice": 2288,
+        "price": 13.52,
+        "localPrice": 6600,
         "currency": "KZT",
-        "discount": 20,
+        "discount": 25,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 4.69
+            "p": 13.52
           }
         ]
       },
       {
         "code": "CO",
-        "price": 5.38,
-        "localPrice": 19599,
+        "price": 16.69,
+        "localPrice": 60750,
         "currency": "COP",
-        "discount": 20,
+        "discount": 25,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 5.38
+            "p": 16.69
           }
         ]
       },
       {
         "code": "US",
-        "price": 6.72,
-        "localPrice": 7.19,
+        "price": 23.36,
+        "localPrice": 24.99,
         "currency": "USD",
-        "discount": 20,
+        "discount": 25,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 6.72
-          }
-        ]
-      },
-      {
-        "code": "PL",
-        "price": 6.87,
-        "localPrice": 30.39,
-        "currency": "PLN",
-        "discount": 20,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 6.87
+            "p": 23.36
           }
         ]
       },
       {
         "code": "DE",
-        "price": 7.19,
-        "localPrice": 7.19,
+        "price": 24.99,
+        "localPrice": 24.99,
         "currency": "EUR",
-        "discount": 20,
+        "discount": 25,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 7.19
+            "p": 24.99
+          }
+        ]
+      },
+      {
+        "code": "PL",
+        "price": 27.45,
+        "localPrice": 121.49,
+        "currency": "PLN",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 27.45
           }
         ]
       }
@@ -6077,396 +6927,126 @@ window.GAMES_DATA = [
     ]
   },
   {
-    "appid": 3321460,
-    "title": "Crimson Desert Enhanced",
+    "appid": 381210,
+    "title": "Dead by Daylight",
     "genre": "Action",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/236f3814be7a97d86831800691b6096d449222a8/header.jpg?t=1798107232",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/header.jpg?t=1797955144",
     "emoji": "🎯",
-    "color": "#ffd166",
-    "base": 61.52,
-    "disc": -47,
+    "color": "#36d399",
+    "base": 5.6,
+    "disc": -17,
     "countries": [
       {
-        "code": "ID",
-        "price": 32.42,
-        "localPrice": 639200,
-        "currency": "IDR",
-        "discount": 20,
+        "code": "BR",
+        "price": 4.63,
+        "localPrice": 27.99,
+        "currency": "BRL",
+        "discount": 60,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 32.42
-          }
-        ]
-      },
-      {
-        "code": "PH",
-        "price": 34.91,
-        "localPrice": 2392,
-        "currency": "PHP",
-        "discount": 20,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 34.91
+            "p": 4.63
           }
         ]
       },
       {
         "code": "IN",
-        "price": 36.22,
-        "localPrice": 3599,
+        "price": 4.66,
+        "localPrice": 463,
         "currency": "INR",
-        "discount": 20,
+        "discount": 60,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 36.22
-          }
-        ]
-      },
-      {
-        "code": "UA",
-        "price": 40.77,
-        "localPrice": 1959,
-        "currency": "UAH",
-        "discount": 20,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 40.77
-          }
-        ]
-      },
-      {
-        "code": "CL",
-        "price": 44.25,
-        "localPrice": 47999,
-        "currency": "CLP",
-        "discount": 20,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 44.25
-          }
-        ]
-      },
-      {
-        "code": "KZ",
-        "price": 45.89,
-        "localPrice": 22399,
-        "currency": "KZT",
-        "discount": 20,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 45.89
-          }
-        ]
-      },
-      {
-        "code": "BR",
-        "price": 46.33,
-        "localPrice": 279.99,
-        "currency": "BRL",
-        "discount": 20,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 46.33
+            "p": 4.66
           }
         ]
       },
       {
         "code": "TR",
-        "price": 52.34,
-        "localPrice": 55.99,
+        "price": 5.6,
+        "localPrice": 5.99,
         "currency": "USD",
-        "discount": 20,
+        "discount": 60,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 52.34
+            "p": 5.6
           }
         ]
       },
       {
         "code": "AR",
-        "price": 52.34,
-        "localPrice": 55.99,
+        "price": 5.6,
+        "localPrice": 5.99,
         "currency": "USD",
-        "discount": 20,
+        "discount": 60,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 52.34
-          }
-        ]
-      },
-      {
-        "code": "US",
-        "price": 52.34,
-        "localPrice": 55.99,
-        "currency": "USD",
-        "discount": 20,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 52.34
-          }
-        ]
-      },
-      {
-        "code": "PL",
-        "price": 54.04,
-        "localPrice": 239.2,
-        "currency": "PLN",
-        "discount": 20,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 54.04
-          }
-        ]
-      },
-      {
-        "code": "ZA",
-        "price": 54.74,
-        "localPrice": 1039.2,
-        "currency": "ZAR",
-        "discount": 20,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 54.74
-          }
-        ]
-      },
-      {
-        "code": "DE",
-        "price": 55.99,
-        "localPrice": 55.99,
-        "currency": "EUR",
-        "discount": 20,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 55.99
-          }
-        ]
-      },
-      {
-        "code": "CO",
-        "price": 61.52,
-        "localPrice": 223920,
-        "currency": "COP",
-        "discount": 20,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 61.52
+            "p": 5.6
           }
         ]
       }
     ],
     "editions": [
       {
-        "id": 1176092,
-        "name": "Crimson Desert Enhanced",
+        "id": 71374,
+        "name": "Dead by Daylight",
         "countries": [
           {
-            "code": "ID",
-            "price": 32.42,
-            "localPrice": 639200,
-            "currency": "IDR",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 32.42
-              }
-            ]
-          },
-          {
-            "code": "PH",
-            "price": 34.91,
-            "localPrice": 2392,
-            "currency": "PHP",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 34.91
-              }
-            ]
-          },
-          {
-            "code": "IN",
-            "price": 36.22,
-            "localPrice": 3599,
-            "currency": "INR",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 36.22
-              }
-            ]
-          },
-          {
-            "code": "UA",
-            "price": 40.77,
-            "localPrice": 1959,
-            "currency": "UAH",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 40.77
-              }
-            ]
-          },
-          {
-            "code": "CL",
-            "price": 44.25,
-            "localPrice": 47999,
-            "currency": "CLP",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 44.25
-              }
-            ]
-          },
-          {
-            "code": "KZ",
-            "price": 45.89,
-            "localPrice": 22399,
-            "currency": "KZT",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 45.89
-              }
-            ]
-          },
-          {
             "code": "BR",
-            "price": 46.33,
-            "localPrice": 279.99,
+            "price": 4.63,
+            "localPrice": 27.99,
             "currency": "BRL",
             "shop": "Steam",
             "shops": [
               {
                 "s": "Steam",
-                "p": 46.33
+                "p": 4.63
+              }
+            ]
+          },
+          {
+            "code": "IN",
+            "price": 4.66,
+            "localPrice": 463,
+            "currency": "INR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 4.66
               }
             ]
           },
           {
             "code": "TR",
-            "price": 52.34,
-            "localPrice": 55.99,
+            "price": 5.6,
+            "localPrice": 5.99,
             "currency": "USD",
             "shop": "Steam",
             "shops": [
               {
                 "s": "Steam",
-                "p": 52.34
+                "p": 5.6
               }
             ]
           },
           {
             "code": "AR",
-            "price": 52.34,
-            "localPrice": 55.99,
+            "price": 5.6,
+            "localPrice": 5.99,
             "currency": "USD",
             "shop": "Steam",
             "shops": [
               {
                 "s": "Steam",
-                "p": 52.34
-              }
-            ]
-          },
-          {
-            "code": "US",
-            "price": 52.34,
-            "localPrice": 55.99,
-            "currency": "USD",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 52.34
-              }
-            ]
-          },
-          {
-            "code": "PL",
-            "price": 54.04,
-            "localPrice": 239.2,
-            "currency": "PLN",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 54.04
-              }
-            ]
-          },
-          {
-            "code": "ZA",
-            "price": 54.74,
-            "localPrice": 1039.2,
-            "currency": "ZAR",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 54.74
-              }
-            ]
-          },
-          {
-            "code": "DE",
-            "price": 55.99,
-            "localPrice": 55.99,
-            "currency": "EUR",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 55.99
-              }
-            ]
-          },
-          {
-            "code": "CO",
-            "price": 61.52,
-            "localPrice": 223920,
-            "currency": "COP",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 61.52
+                "p": 5.6
               }
             ]
           }
@@ -6474,193 +7054,1121 @@ window.GAMES_DATA = [
         "label": "Standard"
       },
       {
-        "id": 1418529,
-        "name": "Crimson Desert Enhanced Deluxe Edition",
+        "id": 1100714,
+        "name": "Dead by Daylight - Gold Edition",
         "countries": [
           {
-            "code": "ID",
-            "price": 37.06,
-            "localPrice": 730800,
-            "currency": "IDR",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 37.06
-              }
-            ]
-          },
-          {
-            "code": "PH",
-            "price": 40.51,
-            "localPrice": 2776,
-            "currency": "PHP",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 40.51
-              }
-            ]
-          },
-          {
-            "code": "IN",
-            "price": 41.29,
-            "localPrice": 4103,
-            "currency": "INR",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 41.29
-              }
-            ]
-          },
-          {
-            "code": "UA",
-            "price": 46.6,
-            "localPrice": 2239,
-            "currency": "UAH",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 46.6
-              }
-            ]
-          },
-          {
-            "code": "CL",
-            "price": 51.63,
-            "localPrice": 55999,
-            "currency": "CLP",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 51.63
-              }
-            ]
-          },
-          {
             "code": "BR",
-            "price": 52.94,
-            "localPrice": 319.99,
+            "price": 20.27,
+            "localPrice": 122.49,
             "currency": "BRL",
             "shop": "Steam",
             "shops": [
               {
                 "s": "Steam",
-                "p": 52.94
+                "p": 20.27
               }
             ]
           },
           {
-            "code": "KZ",
-            "price": 54.08,
-            "localPrice": 26399,
-            "currency": "KZT",
+            "code": "IN",
+            "price": 20.42,
+            "localPrice": 2029,
+            "currency": "INR",
             "shop": "Steam",
             "shops": [
               {
                 "s": "Steam",
-                "p": 54.08
+                "p": 20.42
               }
             ]
           },
           {
             "code": "TR",
-            "price": 59.81,
-            "localPrice": 63.99,
+            "price": 24.53,
+            "localPrice": 26.24,
             "currency": "USD",
             "shop": "Steam",
             "shops": [
               {
                 "s": "Steam",
-                "p": 59.81
+                "p": 24.53
               }
             ]
           },
           {
             "code": "AR",
-            "price": 59.81,
-            "localPrice": 63.99,
+            "price": 24.53,
+            "localPrice": 26.24,
             "currency": "USD",
             "shop": "Steam",
             "shops": [
               {
                 "s": "Steam",
-                "p": 59.81
+                "p": 24.53
+              }
+            ]
+          }
+        ],
+        "label": "- Gold Edition"
+      }
+    ]
+  },
+  {
+    "appid": 1771300,
+    "title": "Kingdom Come: Deliverance II",
+    "genre": "Action",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1771300/3b3bcdecd51d41df8efbddb97fa87034238ba99f/header.jpg?t=1797938913",
+    "emoji": "🎯",
+    "color": "#ffd166",
+    "base": 18.54,
+    "disc": -47,
+    "countries": [
+      {
+        "code": "ID",
+        "price": 9.75,
+        "localPrice": 192300,
+        "currency": "IDR",
+        "discount": 70,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 9.75
+          }
+        ]
+      },
+      {
+        "code": "UA",
+        "price": 9.97,
+        "localPrice": 479,
+        "currency": "UAH",
+        "discount": 70,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 9.97
+          }
+        ]
+      },
+      {
+        "code": "IN",
+        "price": 10.14,
+        "localPrice": 1008,
+        "currency": "INR",
+        "discount": 70,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 10.14
+          }
+        ]
+      },
+      {
+        "code": "PH",
+        "price": 10.44,
+        "localPrice": 715.11,
+        "currency": "PHP",
+        "discount": 70,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 10.44
+          }
+        ]
+      },
+      {
+        "code": "VN",
+        "price": 10.8,
+        "localPrice": 299500,
+        "currency": "VND",
+        "discount": 70,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 10.8
+          }
+        ]
+      },
+      {
+        "code": "KZ",
+        "price": 12.35,
+        "localPrice": 6030,
+        "currency": "KZT",
+        "discount": 70,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 12.35
+          }
+        ]
+      },
+      {
+        "code": "CL",
+        "price": 12.44,
+        "localPrice": 13496,
+        "currency": "CLP",
+        "discount": 70,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 12.44
+          }
+        ]
+      },
+      {
+        "code": "TR",
+        "price": 12.61,
+        "localPrice": 13.49,
+        "currency": "USD",
+        "discount": 70,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 12.61
+          }
+        ]
+      },
+      {
+        "code": "AR",
+        "price": 12.61,
+        "localPrice": 13.49,
+        "currency": "USD",
+        "discount": 70,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 12.61
+          }
+        ]
+      },
+      {
+        "code": "BR",
+        "price": 14.84,
+        "localPrice": 89.7,
+        "currency": "BRL",
+        "discount": 70,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 14.84
+          }
+        ]
+      },
+      {
+        "code": "ZA",
+        "price": 15.01,
+        "localPrice": 285,
+        "currency": "ZAR",
+        "discount": 70,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 15.01
+          }
+        ]
+      },
+      {
+        "code": "US",
+        "price": 16.82,
+        "localPrice": 17.99,
+        "currency": "USD",
+        "discount": 70,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 16.82
+          }
+        ]
+      },
+      {
+        "code": "PL",
+        "price": 17.18,
+        "localPrice": 76.05,
+        "currency": "PLN",
+        "discount": 70,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 17.18
+          }
+        ]
+      },
+      {
+        "code": "DE",
+        "price": 17.99,
+        "localPrice": 17.99,
+        "currency": "EUR",
+        "discount": 70,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 17.99
+          }
+        ]
+      },
+      {
+        "code": "CO",
+        "price": 18.54,
+        "localPrice": 67496,
+        "currency": "COP",
+        "discount": 70,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 18.54
+          }
+        ]
+      }
+    ],
+    "editions": [
+      {
+        "id": 635513,
+        "name": "Kingdom Come: Deliverance II",
+        "countries": [
+          {
+            "code": "ID",
+            "price": 9.75,
+            "localPrice": 192300,
+            "currency": "IDR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 9.75
               }
             ]
           },
           {
-            "code": "US",
-            "price": 59.81,
-            "localPrice": 63.99,
+            "code": "UA",
+            "price": 9.97,
+            "localPrice": 479,
+            "currency": "UAH",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 9.97
+              }
+            ]
+          },
+          {
+            "code": "IN",
+            "price": 10.14,
+            "localPrice": 1008,
+            "currency": "INR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 10.14
+              }
+            ]
+          },
+          {
+            "code": "PH",
+            "price": 10.44,
+            "localPrice": 715.11,
+            "currency": "PHP",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 10.44
+              }
+            ]
+          },
+          {
+            "code": "VN",
+            "price": 10.8,
+            "localPrice": 299500,
+            "currency": "VND",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 10.8
+              }
+            ]
+          },
+          {
+            "code": "KZ",
+            "price": 12.35,
+            "localPrice": 6030,
+            "currency": "KZT",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 12.35
+              }
+            ]
+          },
+          {
+            "code": "CL",
+            "price": 12.44,
+            "localPrice": 13496,
+            "currency": "CLP",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 12.44
+              }
+            ]
+          },
+          {
+            "code": "TR",
+            "price": 12.61,
+            "localPrice": 13.49,
             "currency": "USD",
             "shop": "Steam",
             "shops": [
               {
                 "s": "Steam",
-                "p": 59.81
+                "p": 12.61
               }
             ]
           },
           {
-            "code": "PL",
-            "price": 61.27,
-            "localPrice": 271.2,
-            "currency": "PLN",
+            "code": "AR",
+            "price": 12.61,
+            "localPrice": 13.49,
+            "currency": "USD",
             "shop": "Steam",
             "shops": [
               {
                 "s": "Steam",
-                "p": 61.27
+                "p": 12.61
+              }
+            ]
+          },
+          {
+            "code": "BR",
+            "price": 14.84,
+            "localPrice": 89.7,
+            "currency": "BRL",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 14.84
               }
             ]
           },
           {
             "code": "ZA",
-            "price": 62.75,
-            "localPrice": 1191.2,
+            "price": 15.01,
+            "localPrice": 285,
             "currency": "ZAR",
             "shop": "Steam",
             "shops": [
               {
                 "s": "Steam",
-                "p": 62.75
+                "p": 15.01
+              }
+            ]
+          },
+          {
+            "code": "US",
+            "price": 16.82,
+            "localPrice": 17.99,
+            "currency": "USD",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 16.82
+              }
+            ]
+          },
+          {
+            "code": "PL",
+            "price": 17.18,
+            "localPrice": 76.05,
+            "currency": "PLN",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 17.18
               }
             ]
           },
           {
             "code": "DE",
-            "price": 63.99,
-            "localPrice": 63.99,
+            "price": 17.99,
+            "localPrice": 17.99,
             "currency": "EUR",
             "shop": "Steam",
             "shops": [
               {
                 "s": "Steam",
-                "p": 63.99
+                "p": 17.99
               }
             ]
           },
           {
             "code": "CO",
-            "price": 70.34,
-            "localPrice": 255999,
+            "price": 18.54,
+            "localPrice": 67496,
             "currency": "COP",
             "shop": "Steam",
             "shops": [
               {
                 "s": "Steam",
-                "p": 70.34
+                "p": 18.54
               }
             ]
           }
         ],
-        "label": "Deluxe Edition"
+        "label": "Standard"
+      },
+      {
+        "id": 1109733,
+        "name": "Kingdom Come: Deliverance II Royal Edition",
+        "countries": [
+          {
+            "code": "ID",
+            "price": 13.01,
+            "localPrice": 256500,
+            "currency": "IDR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 13.01
+              }
+            ]
+          },
+          {
+            "code": "UA",
+            "price": 13.3,
+            "localPrice": 639,
+            "currency": "UAH",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 13.3
+              }
+            ]
+          },
+          {
+            "code": "IN",
+            "price": 13.53,
+            "localPrice": 1344,
+            "currency": "INR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 13.53
+              }
+            ]
+          },
+          {
+            "code": "PH",
+            "price": 13.91,
+            "localPrice": 953.52,
+            "currency": "PHP",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 13.91
+              }
+            ]
+          },
+          {
+            "code": "VN",
+            "price": 14.4,
+            "localPrice": 399500,
+            "currency": "VND",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 14.4
+              }
+            ]
+          },
+          {
+            "code": "KZ",
+            "price": 16.47,
+            "localPrice": 8040,
+            "currency": "KZT",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 16.47
+              }
+            ]
+          },
+          {
+            "code": "CL",
+            "price": 16.59,
+            "localPrice": 17996,
+            "currency": "CLP",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 16.59
+              }
+            ]
+          },
+          {
+            "code": "TR",
+            "price": 16.82,
+            "localPrice": 17.99,
+            "currency": "USD",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 16.82
+              }
+            ]
+          },
+          {
+            "code": "AR",
+            "price": 16.82,
+            "localPrice": 17.99,
+            "currency": "USD",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 16.82
+              }
+            ]
+          },
+          {
+            "code": "BR",
+            "price": 19.76,
+            "localPrice": 119.4,
+            "currency": "BRL",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 19.76
+              }
+            ]
+          },
+          {
+            "code": "ZA",
+            "price": 19.91,
+            "localPrice": 378,
+            "currency": "ZAR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 19.91
+              }
+            ]
+          },
+          {
+            "code": "US",
+            "price": 22.42,
+            "localPrice": 23.99,
+            "currency": "USD",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 22.42
+              }
+            ]
+          },
+          {
+            "code": "PL",
+            "price": 22.91,
+            "localPrice": 101.41,
+            "currency": "PLN",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 22.91
+              }
+            ]
+          },
+          {
+            "code": "DE",
+            "price": 23.99,
+            "localPrice": 23.99,
+            "currency": "EUR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 23.99
+              }
+            ]
+          },
+          {
+            "code": "CO",
+            "price": 24.73,
+            "localPrice": 89996,
+            "currency": "COP",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 24.73
+              }
+            ]
+          }
+        ],
+        "label": "Royal Edition"
+      }
+    ]
+  },
+  {
+    "appid": 5458210,
+    "title": "How They Built the Pyramids",
+    "genre": "Gelegenheitsspiele",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458210/599d916ffb86b5b08f77205dff6b762d4a9ed836/header.jpg?t=1796980171",
+    "emoji": "🎲",
+    "color": "#36d399",
+    "base": 4.34,
+    "disc": -48,
+    "countries": [
+      {
+        "code": "ID",
+        "price": 2.24,
+        "localPrice": 44249,
+        "currency": "IDR",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 2.24
+          }
+        ]
+      },
+      {
+        "code": "VN",
+        "price": 2.29,
+        "localPrice": 63500,
+        "currency": "VND",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 2.29
+          }
+        ]
+      },
+      {
+        "code": "PH",
+        "price": 2.29,
+        "localPrice": 156.75,
+        "currency": "PHP",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 2.29
+          }
+        ]
+      },
+      {
+        "code": "UA",
+        "price": 2.33,
+        "localPrice": 112,
+        "currency": "UAH",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 2.33
+          }
+        ]
+      },
+      {
+        "code": "ZA",
+        "price": 2.33,
+        "localPrice": 44.24,
+        "currency": "ZAR",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 2.33
+          }
+        ]
+      },
+      {
+        "code": "IN",
+        "price": 2.41,
+        "localPrice": 239,
+        "currency": "INR",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 2.41
+          }
+        ]
+      },
+      {
+        "code": "AR",
+        "price": 2.58,
+        "localPrice": 2.76,
+        "currency": "USD",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 2.58
+          }
+        ]
+      },
+      {
+        "code": "BR",
+        "price": 2.67,
+        "localPrice": 16.11,
+        "currency": "BRL",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 2.67
+          }
+        ]
+      },
+      {
+        "code": "KZ",
+        "price": 2.67,
+        "localPrice": 1305,
+        "currency": "KZT",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 2.67
+          }
+        ]
+      },
+      {
+        "code": "CL",
+        "price": 2.7,
+        "localPrice": 2924,
+        "currency": "CLP",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 2.7
+          }
+        ]
+      },
+      {
+        "code": "CO",
+        "price": 3.09,
+        "localPrice": 11249,
+        "currency": "COP",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 3.09
+          }
+        ]
+      },
+      {
+        "code": "TR",
+        "price": 3.14,
+        "localPrice": 3.36,
+        "currency": "USD",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 3.14
+          }
+        ]
+      },
+      {
+        "code": "PL",
+        "price": 4.06,
+        "localPrice": 17.99,
+        "currency": "PLN",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 4.06
+          }
+        ]
+      },
+      {
+        "code": "US",
+        "price": 4.2,
+        "localPrice": 4.49,
+        "currency": "USD",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 4.2
+          }
+        ]
+      },
+      {
+        "code": "DE",
+        "price": 4.34,
+        "localPrice": 4.34,
+        "currency": "EUR",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 4.34
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "appid": 553850,
+    "title": "HELLDIVERS™ 2",
+    "genre": "Action",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/eac1006e35fa0c190c7393a5d2d5739cdc63e464/header_german.jpg?t=1796723888",
+    "emoji": "🎯",
+    "color": "#36d399",
+    "base": 30.7,
+    "disc": -39,
+    "countries": [
+      {
+        "code": "UA",
+        "price": 18.71,
+        "localPrice": 899,
+        "currency": "UAH",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 18.71
+          }
+        ]
+      },
+      {
+        "code": "IN",
+        "price": 18.86,
+        "localPrice": 1874,
+        "currency": "INR",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 18.86
+          }
+        ]
+      },
+      {
+        "code": "CL",
+        "price": 19.36,
+        "localPrice": 21000,
+        "currency": "CLP",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 19.36
+          }
+        ]
+      },
+      {
+        "code": "PH",
+        "price": 21.78,
+        "localPrice": 1492.5,
+        "currency": "PHP",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 21.78
+          }
+        ]
+      },
+      {
+        "code": "ID",
+        "price": 22.02,
+        "localPrice": 434250,
+        "currency": "IDR",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 22.02
+          }
+        ]
+      },
+      {
+        "code": "BR",
+        "price": 24.76,
+        "localPrice": 149.62,
+        "currency": "BRL",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 24.76
+          }
+        ]
+      },
+      {
+        "code": "KZ",
+        "price": 25.73,
+        "localPrice": 12561,
+        "currency": "KZT",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 25.73
+          }
+        ]
+      },
+      {
+        "code": "TR",
+        "price": 28.03,
+        "localPrice": 29.99,
+        "currency": "USD",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 28.03
+          }
+        ]
+      },
+      {
+        "code": "AR",
+        "price": 28.03,
+        "localPrice": 29.99,
+        "currency": "USD",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 28.03
+          }
+        ]
+      },
+      {
+        "code": "US",
+        "price": 28.03,
+        "localPrice": 29.99,
+        "currency": "USD",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 28.03
+          }
+        ]
+      },
+      {
+        "code": "ZA",
+        "price": 28.41,
+        "localPrice": 539.25,
+        "currency": "ZAR",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 28.41
+          }
+        ]
+      },
+      {
+        "code": "PL",
+        "price": 28.63,
+        "localPrice": 126.75,
+        "currency": "PLN",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 28.63
+          }
+        ]
+      },
+      {
+        "code": "DE",
+        "price": 29.99,
+        "localPrice": 29.99,
+        "currency": "EUR",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 29.99
+          }
+        ]
+      },
+      {
+        "code": "CO",
+        "price": 30.7,
+        "localPrice": 111750,
+        "currency": "COP",
+        "discount": 25,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 30.7
+          }
+        ]
       }
     ]
   },
@@ -7253,754 +8761,396 @@ window.GAMES_DATA = [
     ]
   },
   {
-    "appid": 3219030,
-    "title": "Planet Zoo 2",
-    "genre": "Simulationen",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3219030/a5131aa4b84d04a55e3b9c561d7c886cc22bbe1c/header.jpg?t=1796056795",
-    "emoji": "🎮",
-    "color": "#f472b6",
-    "base": 39.99,
-    "disc": -57,
-    "countries": [
-      {
-        "code": "TR",
-        "price": 17.19,
-        "localPrice": 18.39,
-        "currency": "USD",
-        "discount": 20,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 17.19
-          }
-        ]
-      },
-      {
-        "code": "AR",
-        "price": 17.19,
-        "localPrice": 18.39,
-        "currency": "USD",
-        "discount": 20,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 17.19
-          }
-        ]
-      },
-      {
-        "code": "UA",
-        "price": 19.07,
-        "localPrice": 916,
-        "currency": "UAH",
-        "discount": 20,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 19.07
-          }
-        ]
-      },
-      {
-        "code": "ID",
-        "price": 19.88,
-        "localPrice": 391999,
-        "currency": "IDR",
-        "discount": 20,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 19.88
-          }
-        ]
-      },
-      {
-        "code": "IN",
-        "price": 20.52,
-        "localPrice": 2039,
-        "currency": "INR",
-        "discount": 20,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 20.52
-          }
-        ]
-      },
-      {
-        "code": "BR",
-        "price": 20.52,
-        "localPrice": 123.99,
-        "currency": "BRL",
-        "discount": 20,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 20.52
-          }
-        ]
-      },
-      {
-        "code": "VN",
-        "price": 23.08,
-        "localPrice": 640000,
-        "currency": "VND",
-        "discount": 20,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 23.08
-          }
-        ]
-      },
-      {
-        "code": "PH",
-        "price": 23.34,
-        "localPrice": 1599.2,
-        "currency": "PHP",
-        "discount": 20,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 23.34
-          }
-        ]
-      },
-      {
-        "code": "CL",
-        "price": 25.37,
-        "localPrice": 27519,
-        "currency": "CLP",
-        "discount": 20,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 25.37
-          }
-        ]
-      },
-      {
-        "code": "KZ",
-        "price": 28.52,
-        "localPrice": 13920,
-        "currency": "KZT",
-        "discount": 20,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 28.52
-          }
-        ]
-      },
-      {
-        "code": "ZA",
-        "price": 31.18,
-        "localPrice": 591.99,
-        "currency": "ZAR",
-        "discount": 20,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 31.18
-          }
-        ]
-      },
-      {
-        "code": "CO",
-        "price": 33.85,
-        "localPrice": 123199,
-        "currency": "COP",
-        "discount": 20,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 33.85
-          }
-        ]
-      },
-      {
-        "code": "US",
-        "price": 37.38,
-        "localPrice": 39.99,
-        "currency": "USD",
-        "discount": 20,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 37.38
-          }
-        ]
-      },
-      {
-        "code": "PL",
-        "price": 38.85,
-        "localPrice": 171.99,
-        "currency": "PLN",
-        "discount": 20,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 38.85
-          }
-        ]
-      },
-      {
-        "code": "DE",
-        "price": 39.99,
-        "localPrice": 39.99,
-        "currency": "EUR",
-        "discount": 20,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 39.99
-          }
-        ]
-      }
-    ],
-    "editions": [
-      {
-        "id": 1141182,
-        "name": "Planet Zoo 2",
-        "countries": [
-          {
-            "code": "TR",
-            "price": 17.19,
-            "localPrice": 18.39,
-            "currency": "USD",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 17.19
-              }
-            ]
-          },
-          {
-            "code": "AR",
-            "price": 17.19,
-            "localPrice": 18.39,
-            "currency": "USD",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 17.19
-              }
-            ]
-          },
-          {
-            "code": "UA",
-            "price": 19.07,
-            "localPrice": 916,
-            "currency": "UAH",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 19.07
-              }
-            ]
-          },
-          {
-            "code": "ID",
-            "price": 19.88,
-            "localPrice": 391999,
-            "currency": "IDR",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 19.88
-              }
-            ]
-          },
-          {
-            "code": "IN",
-            "price": 20.52,
-            "localPrice": 2039,
-            "currency": "INR",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 20.52
-              }
-            ]
-          },
-          {
-            "code": "BR",
-            "price": 20.52,
-            "localPrice": 123.99,
-            "currency": "BRL",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 20.52
-              }
-            ]
-          },
-          {
-            "code": "VN",
-            "price": 23.08,
-            "localPrice": 640000,
-            "currency": "VND",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 23.08
-              }
-            ]
-          },
-          {
-            "code": "PH",
-            "price": 23.34,
-            "localPrice": 1599.2,
-            "currency": "PHP",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 23.34
-              }
-            ]
-          },
-          {
-            "code": "CL",
-            "price": 25.37,
-            "localPrice": 27519,
-            "currency": "CLP",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 25.37
-              }
-            ]
-          },
-          {
-            "code": "KZ",
-            "price": 28.52,
-            "localPrice": 13920,
-            "currency": "KZT",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 28.52
-              }
-            ]
-          },
-          {
-            "code": "ZA",
-            "price": 31.18,
-            "localPrice": 591.99,
-            "currency": "ZAR",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 31.18
-              }
-            ]
-          },
-          {
-            "code": "CO",
-            "price": 33.85,
-            "localPrice": 123199,
-            "currency": "COP",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 33.85
-              }
-            ]
-          },
-          {
-            "code": "US",
-            "price": 37.38,
-            "localPrice": 39.99,
-            "currency": "USD",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 37.38
-              }
-            ]
-          },
-          {
-            "code": "PL",
-            "price": 38.85,
-            "localPrice": 171.99,
-            "currency": "PLN",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 38.85
-              }
-            ]
-          },
-          {
-            "code": "DE",
-            "price": 39.99,
-            "localPrice": 39.99,
-            "currency": "EUR",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 39.99
-              }
-            ]
-          }
-        ],
-        "label": "Standard"
-      },
-      {
-        "id": 1646791,
-        "name": "Planet Zoo 2: Deluxe Edition",
-        "countries": [
-          {
-            "code": "TR",
-            "price": 22.42,
-            "localPrice": 23.99,
-            "currency": "USD",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 22.42
-              }
-            ]
-          },
-          {
-            "code": "AR",
-            "price": 22.42,
-            "localPrice": 23.99,
-            "currency": "USD",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 22.42
-              }
-            ]
-          },
-          {
-            "code": "UA",
-            "price": 24.89,
-            "localPrice": 1196,
-            "currency": "UAH",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 24.89
-              }
-            ]
-          },
-          {
-            "code": "IN",
-            "price": 25.95,
-            "localPrice": 2579,
-            "currency": "INR",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 25.95
-              }
-            ]
-          },
-          {
-            "code": "ID",
-            "price": 25.97,
-            "localPrice": 511999,
-            "currency": "IDR",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 25.97
-              }
-            ]
-          },
-          {
-            "code": "BR",
-            "price": 26.47,
-            "localPrice": 159.99,
-            "currency": "BRL",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 26.47
-              }
-            ]
-          },
-          {
-            "code": "VN",
-            "price": 30,
-            "localPrice": 832000,
-            "currency": "VND",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 30
-              }
-            ]
-          },
-          {
-            "code": "PH",
-            "price": 30.34,
-            "localPrice": 2079.2,
-            "currency": "PHP",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 30.34
-              }
-            ]
-          },
-          {
-            "code": "CL",
-            "price": 32.74,
-            "localPrice": 35519,
-            "currency": "CLP",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 32.74
-              }
-            ]
-          },
-          {
-            "code": "KZ",
-            "price": 37.7,
-            "localPrice": 18400,
-            "currency": "KZT",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 37.7
-              }
-            ]
-          },
-          {
-            "code": "ZA",
-            "price": 40.45,
-            "localPrice": 767.99,
-            "currency": "ZAR",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 40.45
-              }
-            ]
-          },
-          {
-            "code": "CO",
-            "price": 44.62,
-            "localPrice": 162399,
-            "currency": "COP",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 44.62
-              }
-            ]
-          },
-          {
-            "code": "US",
-            "price": 48.6,
-            "localPrice": 51.99,
-            "currency": "USD",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 48.6
-              }
-            ]
-          },
-          {
-            "code": "PL",
-            "price": 50.6,
-            "localPrice": 223.99,
-            "currency": "PLN",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 50.6
-              }
-            ]
-          },
-          {
-            "code": "DE",
-            "price": 51.99,
-            "localPrice": 51.99,
-            "currency": "EUR",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 51.99
-              }
-            ]
-          }
-        ],
-        "label": ": Deluxe Edition"
-      }
-    ]
-  },
-  {
-    "appid": 1771300,
-    "title": "Kingdom Come: Deliverance II",
+    "appid": 3321460,
+    "title": "Crimson Desert Enhanced",
     "genre": "Action",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1771300/3b3bcdecd51d41df8efbddb97fa87034238ba99f/header.jpg?t=1797938913",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/236f3814be7a97d86831800691b6096d449222a8/header.jpg?t=1798107232",
     "emoji": "🎯",
     "color": "#ffd166",
-    "base": 14.84,
-    "disc": -32,
+    "base": 61.52,
+    "disc": -47,
     "countries": [
       {
+        "code": "ID",
+        "price": 32.42,
+        "localPrice": 639200,
+        "currency": "IDR",
+        "discount": 20,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 32.42
+          }
+        ]
+      },
+      {
+        "code": "PH",
+        "price": 34.91,
+        "localPrice": 2392,
+        "currency": "PHP",
+        "discount": 20,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 34.91
+          }
+        ]
+      },
+      {
         "code": "IN",
-        "price": 10.14,
-        "localPrice": 1008,
+        "price": 36.22,
+        "localPrice": 3599,
         "currency": "INR",
-        "discount": 70,
+        "discount": 20,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 10.14
+            "p": 36.22
           }
         ]
       },
       {
-        "code": "TR",
-        "price": 12.61,
-        "localPrice": 13.49,
-        "currency": "USD",
-        "discount": 70,
+        "code": "UA",
+        "price": 40.77,
+        "localPrice": 1959,
+        "currency": "UAH",
+        "discount": 20,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 12.61
+            "p": 40.77
           }
         ]
       },
       {
-        "code": "AR",
-        "price": 12.61,
-        "localPrice": 13.49,
-        "currency": "USD",
-        "discount": 70,
+        "code": "CL",
+        "price": 44.25,
+        "localPrice": 47999,
+        "currency": "CLP",
+        "discount": 20,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 12.61
+            "p": 44.25
+          }
+        ]
+      },
+      {
+        "code": "KZ",
+        "price": 45.89,
+        "localPrice": 22399,
+        "currency": "KZT",
+        "discount": 20,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 45.89
           }
         ]
       },
       {
         "code": "BR",
-        "price": 14.84,
-        "localPrice": 89.7,
+        "price": 46.33,
+        "localPrice": 279.99,
         "currency": "BRL",
-        "discount": 70,
+        "discount": 20,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 14.84
+            "p": 46.33
+          }
+        ]
+      },
+      {
+        "code": "TR",
+        "price": 52.34,
+        "localPrice": 55.99,
+        "currency": "USD",
+        "discount": 20,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 52.34
+          }
+        ]
+      },
+      {
+        "code": "AR",
+        "price": 52.34,
+        "localPrice": 55.99,
+        "currency": "USD",
+        "discount": 20,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 52.34
+          }
+        ]
+      },
+      {
+        "code": "US",
+        "price": 52.34,
+        "localPrice": 55.99,
+        "currency": "USD",
+        "discount": 20,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 52.34
+          }
+        ]
+      },
+      {
+        "code": "PL",
+        "price": 54.04,
+        "localPrice": 239.2,
+        "currency": "PLN",
+        "discount": 20,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 54.04
+          }
+        ]
+      },
+      {
+        "code": "ZA",
+        "price": 54.74,
+        "localPrice": 1039.2,
+        "currency": "ZAR",
+        "discount": 20,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 54.74
+          }
+        ]
+      },
+      {
+        "code": "DE",
+        "price": 55.99,
+        "localPrice": 55.99,
+        "currency": "EUR",
+        "discount": 20,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 55.99
+          }
+        ]
+      },
+      {
+        "code": "CO",
+        "price": 61.52,
+        "localPrice": 223920,
+        "currency": "COP",
+        "discount": 20,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 61.52
           }
         ]
       }
     ],
     "editions": [
       {
-        "id": 635513,
-        "name": "Kingdom Come: Deliverance II",
+        "id": 1176092,
+        "name": "Crimson Desert Enhanced",
         "countries": [
           {
+            "code": "ID",
+            "price": 32.42,
+            "localPrice": 639200,
+            "currency": "IDR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 32.42
+              }
+            ]
+          },
+          {
+            "code": "PH",
+            "price": 34.91,
+            "localPrice": 2392,
+            "currency": "PHP",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 34.91
+              }
+            ]
+          },
+          {
             "code": "IN",
-            "price": 10.14,
-            "localPrice": 1008,
+            "price": 36.22,
+            "localPrice": 3599,
             "currency": "INR",
             "shop": "Steam",
             "shops": [
               {
                 "s": "Steam",
-                "p": 10.14
+                "p": 36.22
               }
             ]
           },
           {
-            "code": "TR",
-            "price": 12.61,
-            "localPrice": 13.49,
-            "currency": "USD",
+            "code": "UA",
+            "price": 40.77,
+            "localPrice": 1959,
+            "currency": "UAH",
             "shop": "Steam",
             "shops": [
               {
                 "s": "Steam",
-                "p": 12.61
+                "p": 40.77
               }
             ]
           },
           {
-            "code": "AR",
-            "price": 12.61,
-            "localPrice": 13.49,
-            "currency": "USD",
+            "code": "CL",
+            "price": 44.25,
+            "localPrice": 47999,
+            "currency": "CLP",
             "shop": "Steam",
             "shops": [
               {
                 "s": "Steam",
-                "p": 12.61
+                "p": 44.25
+              }
+            ]
+          },
+          {
+            "code": "KZ",
+            "price": 45.89,
+            "localPrice": 22399,
+            "currency": "KZT",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 45.89
               }
             ]
           },
           {
             "code": "BR",
-            "price": 14.84,
-            "localPrice": 89.7,
+            "price": 46.33,
+            "localPrice": 279.99,
             "currency": "BRL",
             "shop": "Steam",
             "shops": [
               {
                 "s": "Steam",
-                "p": 14.84
+                "p": 46.33
+              }
+            ]
+          },
+          {
+            "code": "TR",
+            "price": 52.34,
+            "localPrice": 55.99,
+            "currency": "USD",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 52.34
+              }
+            ]
+          },
+          {
+            "code": "AR",
+            "price": 52.34,
+            "localPrice": 55.99,
+            "currency": "USD",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 52.34
+              }
+            ]
+          },
+          {
+            "code": "US",
+            "price": 52.34,
+            "localPrice": 55.99,
+            "currency": "USD",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 52.34
+              }
+            ]
+          },
+          {
+            "code": "PL",
+            "price": 54.04,
+            "localPrice": 239.2,
+            "currency": "PLN",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 54.04
+              }
+            ]
+          },
+          {
+            "code": "ZA",
+            "price": 54.74,
+            "localPrice": 1039.2,
+            "currency": "ZAR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 54.74
+              }
+            ]
+          },
+          {
+            "code": "DE",
+            "price": 55.99,
+            "localPrice": 55.99,
+            "currency": "EUR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 55.99
+              }
+            ]
+          },
+          {
+            "code": "CO",
+            "price": 61.52,
+            "localPrice": 223920,
+            "currency": "COP",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 61.52
               }
             ]
           }
@@ -8008,1133 +9158,413 @@ window.GAMES_DATA = [
         "label": "Standard"
       },
       {
-        "id": 1109733,
-        "name": "Kingdom Come: Deliverance II Royal Edition",
+        "id": 1418529,
+        "name": "Crimson Desert Enhanced Deluxe Edition",
         "countries": [
           {
+            "code": "ID",
+            "price": 37.06,
+            "localPrice": 730800,
+            "currency": "IDR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 37.06
+              }
+            ]
+          },
+          {
+            "code": "PH",
+            "price": 40.51,
+            "localPrice": 2776,
+            "currency": "PHP",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 40.51
+              }
+            ]
+          },
+          {
             "code": "IN",
-            "price": 13.53,
-            "localPrice": 1344,
+            "price": 41.29,
+            "localPrice": 4103,
             "currency": "INR",
             "shop": "Steam",
             "shops": [
               {
                 "s": "Steam",
-                "p": 13.53
+                "p": 41.29
               }
             ]
           },
           {
-            "code": "TR",
-            "price": 16.82,
-            "localPrice": 17.99,
-            "currency": "USD",
+            "code": "UA",
+            "price": 46.6,
+            "localPrice": 2239,
+            "currency": "UAH",
             "shop": "Steam",
             "shops": [
               {
                 "s": "Steam",
-                "p": 16.82
+                "p": 46.6
               }
             ]
           },
           {
-            "code": "AR",
-            "price": 16.82,
-            "localPrice": 17.99,
-            "currency": "USD",
+            "code": "CL",
+            "price": 51.63,
+            "localPrice": 55999,
+            "currency": "CLP",
             "shop": "Steam",
             "shops": [
               {
                 "s": "Steam",
-                "p": 16.82
+                "p": 51.63
               }
             ]
           },
           {
             "code": "BR",
-            "price": 19.76,
-            "localPrice": 119.4,
+            "price": 52.94,
+            "localPrice": 319.99,
             "currency": "BRL",
             "shop": "Steam",
             "shops": [
               {
                 "s": "Steam",
-                "p": 19.76
+                "p": 52.94
+              }
+            ]
+          },
+          {
+            "code": "KZ",
+            "price": 54.08,
+            "localPrice": 26399,
+            "currency": "KZT",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 54.08
+              }
+            ]
+          },
+          {
+            "code": "TR",
+            "price": 59.81,
+            "localPrice": 63.99,
+            "currency": "USD",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 59.81
+              }
+            ]
+          },
+          {
+            "code": "AR",
+            "price": 59.81,
+            "localPrice": 63.99,
+            "currency": "USD",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 59.81
+              }
+            ]
+          },
+          {
+            "code": "US",
+            "price": 59.81,
+            "localPrice": 63.99,
+            "currency": "USD",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 59.81
+              }
+            ]
+          },
+          {
+            "code": "PL",
+            "price": 61.27,
+            "localPrice": 271.2,
+            "currency": "PLN",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 61.27
+              }
+            ]
+          },
+          {
+            "code": "ZA",
+            "price": 62.75,
+            "localPrice": 1191.2,
+            "currency": "ZAR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 62.75
+              }
+            ]
+          },
+          {
+            "code": "DE",
+            "price": 63.99,
+            "localPrice": 63.99,
+            "currency": "EUR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 63.99
+              }
+            ]
+          },
+          {
+            "code": "CO",
+            "price": 70.34,
+            "localPrice": 255999,
+            "currency": "COP",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 70.34
               }
             ]
           }
         ],
-        "label": "Royal Edition"
+        "label": "Deluxe Edition"
       }
     ]
   },
   {
-    "appid": 5520870,
-    "title": "Carrot Planet",
-    "genre": "Indie",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/3b5c575382a75864278235c8ab20ff4bcf9419c7/header.jpg?t=1798394157",
-    "emoji": "🎨",
+    "appid": 526870,
+    "title": "Satisfactory",
+    "genre": "Abenteuer",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/526870/header.jpg?t=1791192059",
+    "emoji": "🗺️",
     "color": "#f472b6",
-    "base": 8.99,
-    "disc": -55,
+    "base": 29.25,
+    "disc": -64,
     "countries": [
       {
         "code": "ID",
-        "price": 4.06,
-        "localPrice": 79999,
+        "price": 10.65,
+        "localPrice": 209999,
         "currency": "IDR",
-        "discount": 0,
+        "discount": 30,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 4.06
-          }
-        ]
-      },
-      {
-        "code": "PH",
-        "price": 4.36,
-        "localPrice": 299,
-        "currency": "PHP",
-        "discount": 0,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 4.36
+            "p": 10.65
           }
         ]
       },
       {
         "code": "UA",
-        "price": 4.37,
-        "localPrice": 210,
+        "price": 10.78,
+        "localPrice": 518,
         "currency": "UAH",
-        "discount": 0,
+        "discount": 30,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 4.37
+            "p": 10.78
           }
         ]
       },
       {
-        "code": "VN",
-        "price": 4.51,
-        "localPrice": 125000,
-        "currency": "VND",
-        "discount": 0,
+        "code": "PH",
+        "price": 11.24,
+        "localPrice": 770,
+        "currency": "PHP",
+        "discount": 30,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 4.51
+            "p": 11.24
           }
         ]
       },
       {
         "code": "IN",
-        "price": 4.52,
-        "localPrice": 449,
+        "price": 11.27,
+        "localPrice": 1120,
         "currency": "INR",
-        "discount": 0,
+        "discount": 30,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 4.52
+            "p": 11.27
+          }
+        ]
+      },
+      {
+        "code": "VN",
+        "price": 11.86,
+        "localPrice": 329000,
+        "currency": "VND",
+        "discount": 30,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 11.86
           }
         ]
       },
       {
         "code": "ZA",
-        "price": 4.74,
-        "localPrice": 89.99,
+        "price": 12.17,
+        "localPrice": 231,
         "currency": "ZAR",
-        "discount": 0,
+        "discount": 30,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 4.74
-          }
-        ]
-      },
-      {
-        "code": "AR",
-        "price": 4.94,
-        "localPrice": 5.29,
-        "currency": "USD",
-        "discount": 0,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 4.94
-          }
-        ]
-      },
-      {
-        "code": "BR",
-        "price": 4.96,
-        "localPrice": 29.99,
-        "currency": "BRL",
-        "discount": 0,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 4.96
-          }
-        ]
-      },
-      {
-        "code": "KZ",
-        "price": 5.29,
-        "localPrice": 2580,
-        "currency": "KZT",
-        "discount": 0,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 5.29
+            "p": 12.17
           }
         ]
       },
       {
         "code": "CL",
-        "price": 5.44,
-        "localPrice": 5899,
+        "price": 12.26,
+        "localPrice": 13300,
         "currency": "CLP",
-        "discount": 0,
+        "discount": 30,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 5.44
+            "p": 12.26
           }
         ]
       },
       {
         "code": "TR",
-        "price": 6.16,
-        "localPrice": 6.59,
+        "price": 12.42,
+        "localPrice": 13.29,
         "currency": "USD",
-        "discount": 0,
+        "discount": 30,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 6.16
+            "p": 12.42
           }
         ]
       },
       {
-        "code": "CO",
-        "price": 6.18,
-        "localPrice": 22499,
-        "currency": "COP",
-        "discount": 0,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 6.18
-          }
-        ]
-      },
-      {
-        "code": "PL",
-        "price": 8.13,
-        "localPrice": 35.99,
-        "currency": "PLN",
-        "discount": 0,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 8.13
-          }
-        ]
-      },
-      {
-        "code": "US",
-        "price": 8.4,
-        "localPrice": 8.99,
+        "code": "AR",
+        "price": 12.42,
+        "localPrice": 13.29,
         "currency": "USD",
-        "discount": 0,
+        "discount": 30,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 8.4
-          }
-        ]
-      },
-      {
-        "code": "DE",
-        "price": 8.99,
-        "localPrice": 8.99,
-        "currency": "EUR",
-        "discount": 0,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 8.99
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "appid": 381210,
-    "title": "Dead by Daylight",
-    "genre": "Action",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/header.jpg?t=1797955144",
-    "emoji": "🎯",
-    "color": "#36d399",
-    "base": 7.99,
-    "disc": -55,
-    "countries": [
-      {
-        "code": "UA",
-        "price": 3.56,
-        "localPrice": 171,
-        "currency": "UAH",
-        "discount": 60,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 3.56
-          }
-        ]
-      },
-      {
-        "code": "PH",
-        "price": 4.32,
-        "localPrice": 295.99,
-        "currency": "PHP",
-        "discount": 60,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 4.32
-          }
-        ]
-      },
-      {
-        "code": "CL",
-        "price": 4.42,
-        "localPrice": 4797,
-        "currency": "CLP",
-        "discount": 60,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 4.42
-          }
-        ]
-      },
-      {
-        "code": "ID",
-        "price": 4.46,
-        "localPrice": 87956,
-        "currency": "IDR",
-        "discount": 60,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 4.46
+            "p": 12.42
           }
         ]
       },
       {
         "code": "BR",
-        "price": 4.63,
+        "price": 12.51,
+        "localPrice": 75.59,
+        "currency": "BRL",
+        "discount": 30,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 12.51
+          }
+        ]
+      },
+      {
+        "code": "KZ",
+        "price": 13.34,
+        "localPrice": 6510,
+        "currency": "KZT",
+        "discount": 30,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 13.34
+          }
+        ]
+      },
+      {
+        "code": "CO",
+        "price": 16.54,
+        "localPrice": 60200,
+        "currency": "COP",
+        "discount": 30,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 16.54
+          }
+        ]
+      },
+      {
+        "code": "US",
+        "price": 26.16,
         "localPrice": 27.99,
-        "currency": "BRL",
-        "discount": 60,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 4.63
-          }
-        ]
-      },
-      {
-        "code": "IN",
-        "price": 4.66,
-        "localPrice": 463,
-        "currency": "INR",
-        "discount": 60,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 4.66
-          }
-        ]
-      },
-      {
-        "code": "VN",
-        "price": 4.9,
-        "localPrice": 136000,
-        "currency": "VND",
-        "discount": 60,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 4.9
-          }
-        ]
-      },
-      {
-        "code": "TR",
-        "price": 5.6,
-        "localPrice": 5.99,
         "currency": "USD",
-        "discount": 60,
+        "discount": 30,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 5.6
-          }
-        ]
-      },
-      {
-        "code": "AR",
-        "price": 5.6,
-        "localPrice": 5.99,
-        "currency": "USD",
-        "discount": 60,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 5.6
-          }
-        ]
-      },
-      {
-        "code": "ZA",
-        "price": 6.11,
-        "localPrice": 115.99,
-        "currency": "ZAR",
-        "discount": 60,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 6.11
-          }
-        ]
-      },
-      {
-        "code": "KZ",
-        "price": 6.55,
-        "localPrice": 3199,
-        "currency": "KZT",
-        "discount": 60,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 6.55
-          }
-        ]
-      },
-      {
-        "code": "CO",
-        "price": 6.85,
-        "localPrice": 24931,
-        "currency": "COP",
-        "discount": 60,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 6.85
-          }
-        ]
-      },
-      {
-        "code": "PL",
-        "price": 7.41,
-        "localPrice": 32.79,
-        "currency": "PLN",
-        "discount": 60,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 7.41
-          }
-        ]
-      },
-      {
-        "code": "US",
-        "price": 7.47,
-        "localPrice": 7.99,
-        "currency": "USD",
-        "discount": 60,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 7.47
+            "p": 26.16
           }
         ]
       },
       {
         "code": "DE",
-        "price": 7.99,
-        "localPrice": 7.99,
+        "price": 27.29,
+        "localPrice": 27.29,
         "currency": "EUR",
-        "discount": 60,
+        "discount": 30,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 7.99
-          }
-        ]
-      }
-    ],
-    "editions": [
-      {
-        "id": 71374,
-        "name": "Dead by Daylight",
-        "countries": [
-          {
-            "code": "UA",
-            "price": 3.56,
-            "localPrice": 171,
-            "currency": "UAH",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 3.56
-              }
-            ]
-          },
-          {
-            "code": "PH",
-            "price": 4.32,
-            "localPrice": 295.99,
-            "currency": "PHP",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 4.32
-              }
-            ]
-          },
-          {
-            "code": "CL",
-            "price": 4.42,
-            "localPrice": 4797,
-            "currency": "CLP",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 4.42
-              }
-            ]
-          },
-          {
-            "code": "ID",
-            "price": 4.46,
-            "localPrice": 87956,
-            "currency": "IDR",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 4.46
-              }
-            ]
-          },
-          {
-            "code": "BR",
-            "price": 4.63,
-            "localPrice": 27.99,
-            "currency": "BRL",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 4.63
-              }
-            ]
-          },
-          {
-            "code": "IN",
-            "price": 4.66,
-            "localPrice": 463,
-            "currency": "INR",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 4.66
-              }
-            ]
-          },
-          {
-            "code": "VN",
-            "price": 4.9,
-            "localPrice": 136000,
-            "currency": "VND",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 4.9
-              }
-            ]
-          },
-          {
-            "code": "TR",
-            "price": 5.6,
-            "localPrice": 5.99,
-            "currency": "USD",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 5.6
-              }
-            ]
-          },
-          {
-            "code": "AR",
-            "price": 5.6,
-            "localPrice": 5.99,
-            "currency": "USD",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 5.6
-              }
-            ]
-          },
-          {
-            "code": "ZA",
-            "price": 6.11,
-            "localPrice": 115.99,
-            "currency": "ZAR",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 6.11
-              }
-            ]
-          },
-          {
-            "code": "KZ",
-            "price": 6.55,
-            "localPrice": 3199,
-            "currency": "KZT",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 6.55
-              }
-            ]
-          },
-          {
-            "code": "CO",
-            "price": 6.85,
-            "localPrice": 24931,
-            "currency": "COP",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 6.85
-              }
-            ]
-          },
-          {
-            "code": "PL",
-            "price": 7.41,
-            "localPrice": 32.79,
-            "currency": "PLN",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 7.41
-              }
-            ]
-          },
-          {
-            "code": "US",
-            "price": 7.47,
-            "localPrice": 7.99,
-            "currency": "USD",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 7.47
-              }
-            ]
-          },
-          {
-            "code": "DE",
-            "price": 7.99,
-            "localPrice": 7.99,
-            "currency": "EUR",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 7.99
-              }
-            ]
-          }
-        ],
-        "label": "Standard"
-      },
-      {
-        "id": 1100714,
-        "name": "Dead by Daylight - Gold Edition",
-        "countries": [
-          {
-            "code": "UA",
-            "price": 15.8,
-            "localPrice": 759,
-            "currency": "UAH",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 15.8
-              }
-            ]
-          },
-          {
-            "code": "PH",
-            "price": 18.9,
-            "localPrice": 1294.99,
-            "currency": "PHP",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 18.9
-              }
-            ]
-          },
-          {
-            "code": "CL",
-            "price": 19.36,
-            "localPrice": 20997,
-            "currency": "CLP",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 19.36
-              }
-            ]
-          },
-          {
-            "code": "ID",
-            "price": 19.52,
-            "localPrice": 384945,
-            "currency": "IDR",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 19.52
-              }
-            ]
-          },
-          {
-            "code": "BR",
-            "price": 20.27,
-            "localPrice": 122.49,
-            "currency": "BRL",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 20.27
-              }
-            ]
-          },
-          {
-            "code": "IN",
-            "price": 20.42,
-            "localPrice": 2029,
-            "currency": "INR",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 20.42
-              }
-            ]
-          },
-          {
-            "code": "VN",
-            "price": 21.45,
-            "localPrice": 595000,
-            "currency": "VND",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 21.45
-              }
-            ]
-          },
-          {
-            "code": "TR",
-            "price": 24.53,
-            "localPrice": 26.24,
-            "currency": "USD",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 24.53
-              }
-            ]
-          },
-          {
-            "code": "AR",
-            "price": 24.53,
-            "localPrice": 26.24,
-            "currency": "USD",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 24.53
-              }
-            ]
-          },
-          {
-            "code": "ZA",
-            "price": 26.73,
-            "localPrice": 507.49,
-            "currency": "ZAR",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 26.73
-              }
-            ]
-          },
-          {
-            "code": "KZ",
-            "price": 28.68,
-            "localPrice": 13999,
-            "currency": "KZT",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 28.68
-              }
-            ]
-          },
-          {
-            "code": "CO",
-            "price": 29.98,
-            "localPrice": 109114,
-            "currency": "COP",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 29.98
-              }
-            ]
-          },
-          {
-            "code": "PL",
-            "price": 32.3,
-            "localPrice": 142.99,
-            "currency": "PLN",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 32.3
-              }
-            ]
-          },
-          {
-            "code": "US",
-            "price": 32.71,
-            "localPrice": 34.99,
-            "currency": "USD",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 32.71
-              }
-            ]
-          },
-          {
-            "code": "DE",
-            "price": 34.99,
-            "localPrice": 34.99,
-            "currency": "EUR",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 34.99
-              }
-            ]
-          }
-        ],
-        "label": "- Gold Edition"
-      }
-    ]
-  },
-  {
-    "appid": 2406770,
-    "title": "Bodycam",
-    "genre": "Action",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
-    "emoji": "🎯",
-    "color": "#36d399",
-    "base": 27.45,
-    "disc": -61,
-    "countries": [
-      {
-        "code": "ID",
-        "price": 10.84,
-        "localPrice": 213749,
-        "currency": "IDR",
-        "discount": 25,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 10.84
-          }
-        ]
-      },
-      {
-        "code": "UA",
-        "price": 10.93,
-        "localPrice": 525,
-        "currency": "UAH",
-        "discount": 25,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 10.93
-          }
-        ]
-      },
-      {
-        "code": "IN",
-        "price": 11.32,
-        "localPrice": 1125,
-        "currency": "INR",
-        "discount": 25,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 11.32
-          }
-        ]
-      },
-      {
-        "code": "PH",
-        "price": 11.49,
-        "localPrice": 787.5,
-        "currency": "PHP",
-        "discount": 25,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 11.49
-          }
-        ]
-      },
-      {
-        "code": "VN",
-        "price": 12.02,
-        "localPrice": 333500,
-        "currency": "VND",
-        "discount": 25,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 12.02
-          }
-        ]
-      },
-      {
-        "code": "ZA",
-        "price": 12.44,
-        "localPrice": 236.25,
-        "currency": "ZAR",
-        "discount": 25,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 12.44
-          }
-        ]
-      },
-      {
-        "code": "CL",
-        "price": 12.45,
-        "localPrice": 13500,
-        "currency": "CLP",
-        "discount": 25,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 12.45
-          }
-        ]
-      },
-      {
-        "code": "TR",
-        "price": 12.61,
-        "localPrice": 13.49,
-        "currency": "USD",
-        "discount": 25,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 12.61
-          }
-        ]
-      },
-      {
-        "code": "AR",
-        "price": 12.61,
-        "localPrice": 13.49,
-        "currency": "USD",
-        "discount": 25,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 12.61
-          }
-        ]
-      },
-      {
-        "code": "BR",
-        "price": 12.66,
-        "localPrice": 76.49,
-        "currency": "BRL",
-        "discount": 25,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 12.66
-          }
-        ]
-      },
-      {
-        "code": "KZ",
-        "price": 13.52,
-        "localPrice": 6600,
-        "currency": "KZT",
-        "discount": 25,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 13.52
-          }
-        ]
-      },
-      {
-        "code": "CO",
-        "price": 16.69,
-        "localPrice": 60750,
-        "currency": "COP",
-        "discount": 25,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 16.69
-          }
-        ]
-      },
-      {
-        "code": "US",
-        "price": 23.36,
-        "localPrice": 24.99,
-        "currency": "USD",
-        "discount": 25,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 23.36
-          }
-        ]
-      },
-      {
-        "code": "DE",
-        "price": 24.99,
-        "localPrice": 24.99,
-        "currency": "EUR",
-        "discount": 25,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 24.99
+            "p": 27.29
           }
         ]
       },
       {
         "code": "PL",
-        "price": 27.45,
-        "localPrice": 121.49,
+        "price": 29.25,
+        "localPrice": 129.49,
         "currency": "PLN",
-        "discount": 25,
+        "discount": 30,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 27.45
+            "p": 29.25
           }
         ]
       }
@@ -9769,423 +10199,423 @@ window.GAMES_DATA = [
     ]
   },
   {
-    "appid": 2075800,
-    "title": "STAR WARS Zero Company™",
-    "genre": "Abenteuer",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2075800/2c7d5dad080c4888faaa03c4a955136c50f5bfae/header.jpg?t=1790340688",
-    "emoji": "🗺️",
-    "color": "#4f8cff",
-    "base": 38.47,
-    "disc": -54,
+    "appid": 1285190,
+    "title": "Borderlands 4",
+    "genre": "Action",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285190/986a88d1b0e1420b00183def2a7034508353afa3/header.jpg?t=1795638417",
+    "emoji": "🎯",
+    "color": "#f472b6",
+    "base": 26.29,
+    "disc": -50,
     "countries": [
       {
         "code": "IN",
-        "price": 17.6,
-        "localPrice": 1749,
+        "price": 13.27,
+        "localPrice": 1319,
         "currency": "INR",
-        "discount": 30,
+        "discount": 67,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 17.6
+            "p": 13.27
           }
         ]
       },
       {
         "code": "ID",
-        "price": 20.2,
-        "localPrice": 398300,
+        "price": 13.37,
+        "localPrice": 263670,
         "currency": "IDR",
-        "discount": 30,
+        "discount": 67,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 20.2
-          }
-        ]
-      },
-      {
-        "code": "VN",
-        "price": 22.7,
-        "localPrice": 629500,
-        "currency": "VND",
-        "discount": 30,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 22.7
-          }
-        ]
-      },
-      {
-        "code": "BR",
-        "price": 23.05,
-        "localPrice": 139.3,
-        "currency": "BRL",
-        "discount": 30,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 23.05
-          }
-        ]
-      },
-      {
-        "code": "UA",
-        "price": 23.29,
-        "localPrice": 1119,
-        "currency": "UAH",
-        "discount": 30,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 23.29
+            "p": 13.37
           }
         ]
       },
       {
         "code": "PH",
-        "price": 25.53,
-        "localPrice": 1749.3,
+        "price": 14.06,
+        "localPrice": 963.6,
         "currency": "PHP",
-        "discount": 30,
+        "discount": 67,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 25.53
+            "p": 14.06
           }
         ]
       },
       {
-        "code": "CL",
-        "price": 28.98,
-        "localPrice": 31430,
-        "currency": "CLP",
-        "discount": 30,
+        "code": "VN",
+        "price": 14.4,
+        "localPrice": 399500,
+        "currency": "VND",
+        "discount": 67,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 28.98
-          }
-        ]
-      },
-      {
-        "code": "ZA",
-        "price": 29.5,
-        "localPrice": 559.96,
-        "currency": "ZAR",
-        "discount": 30,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 29.5
-          }
-        ]
-      },
-      {
-        "code": "TR",
-        "price": 32.71,
-        "localPrice": 34.99,
-        "currency": "USD",
-        "discount": 30,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 32.71
-          }
-        ]
-      },
-      {
-        "code": "AR",
-        "price": 32.71,
-        "localPrice": 34.99,
-        "currency": "USD",
-        "discount": 30,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 32.71
-          }
-        ]
-      },
-      {
-        "code": "US",
-        "price": 32.71,
-        "localPrice": 34.99,
-        "currency": "USD",
-        "discount": 30,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 32.71
-          }
-        ]
-      },
-      {
-        "code": "PL",
-        "price": 34.77,
-        "localPrice": 153.93,
-        "currency": "PLN",
-        "discount": 30,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 34.77
-          }
-        ]
-      },
-      {
-        "code": "DE",
-        "price": 34.99,
-        "localPrice": 34.99,
-        "currency": "EUR",
-        "discount": 30,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 34.99
+            "p": 14.4
           }
         ]
       },
       {
         "code": "KZ",
-        "price": 35.85,
-        "localPrice": 17499,
+        "price": 17.58,
+        "localPrice": 8579,
         "currency": "KZT",
-        "discount": 30,
+        "discount": 67,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 35.85
+            "p": 17.58
+          }
+        ]
+      },
+      {
+        "code": "CL",
+        "price": 19.17,
+        "localPrice": 20789,
+        "currency": "CLP",
+        "discount": 67,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 19.17
+          }
+        ]
+      },
+      {
+        "code": "UA",
+        "price": 20.59,
+        "localPrice": 989,
+        "currency": "UAH",
+        "discount": 67,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 20.59
+          }
+        ]
+      },
+      {
+        "code": "BR",
+        "price": 20.74,
+        "localPrice": 125.36,
+        "currency": "BRL",
+        "discount": 67,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 20.74
+          }
+        ]
+      },
+      {
+        "code": "TR",
+        "price": 21.58,
+        "localPrice": 23.09,
+        "currency": "USD",
+        "discount": 67,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 21.58
+          }
+        ]
+      },
+      {
+        "code": "AR",
+        "price": 21.58,
+        "localPrice": 23.09,
+        "currency": "USD",
+        "discount": 67,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 21.58
+          }
+        ]
+      },
+      {
+        "code": "US",
+        "price": 21.58,
+        "localPrice": 23.09,
+        "currency": "USD",
+        "discount": 67,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 21.58
+          }
+        ]
+      },
+      {
+        "code": "PL",
+        "price": 22.29,
+        "localPrice": 98.67,
+        "currency": "PLN",
+        "discount": 67,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 22.29
+          }
+        ]
+      },
+      {
+        "code": "ZA",
+        "price": 22.58,
+        "localPrice": 428.67,
+        "currency": "ZAR",
+        "discount": 67,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 22.58
+          }
+        ]
+      },
+      {
+        "code": "DE",
+        "price": 23.09,
+        "localPrice": 23.09,
+        "currency": "EUR",
+        "discount": 67,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 23.09
           }
         ]
       },
       {
         "code": "CO",
-        "price": 38.47,
-        "localPrice": 139999,
+        "price": 26.29,
+        "localPrice": 95667,
         "currency": "COP",
-        "discount": 30,
+        "discount": 67,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 38.47
+            "p": 26.29
           }
         ]
       }
     ],
     "editions": [
       {
-        "id": 741662,
-        "name": "STAR WARS Zero Company™",
+        "id": 447947,
+        "name": "Borderlands 4",
         "countries": [
           {
             "code": "IN",
-            "price": 17.6,
-            "localPrice": 1749,
+            "price": 13.27,
+            "localPrice": 1319,
             "currency": "INR",
             "shop": "Steam",
             "shops": [
               {
                 "s": "Steam",
-                "p": 17.6
+                "p": 13.27
               }
             ]
           },
           {
             "code": "ID",
-            "price": 20.2,
-            "localPrice": 398300,
+            "price": 13.37,
+            "localPrice": 263670,
             "currency": "IDR",
             "shop": "Steam",
             "shops": [
               {
                 "s": "Steam",
-                "p": 20.2
-              }
-            ]
-          },
-          {
-            "code": "VN",
-            "price": 22.7,
-            "localPrice": 629500,
-            "currency": "VND",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 22.7
-              }
-            ]
-          },
-          {
-            "code": "BR",
-            "price": 23.05,
-            "localPrice": 139.3,
-            "currency": "BRL",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 23.05
-              }
-            ]
-          },
-          {
-            "code": "UA",
-            "price": 23.29,
-            "localPrice": 1119,
-            "currency": "UAH",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 23.29
+                "p": 13.37
               }
             ]
           },
           {
             "code": "PH",
-            "price": 25.53,
-            "localPrice": 1749.3,
+            "price": 14.06,
+            "localPrice": 963.6,
             "currency": "PHP",
             "shop": "Steam",
             "shops": [
               {
                 "s": "Steam",
-                "p": 25.53
+                "p": 14.06
               }
             ]
           },
           {
-            "code": "CL",
-            "price": 28.98,
-            "localPrice": 31430,
-            "currency": "CLP",
+            "code": "VN",
+            "price": 14.4,
+            "localPrice": 399500,
+            "currency": "VND",
             "shop": "Steam",
             "shops": [
               {
                 "s": "Steam",
-                "p": 28.98
-              }
-            ]
-          },
-          {
-            "code": "ZA",
-            "price": 29.5,
-            "localPrice": 559.96,
-            "currency": "ZAR",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 29.5
-              }
-            ]
-          },
-          {
-            "code": "TR",
-            "price": 32.71,
-            "localPrice": 34.99,
-            "currency": "USD",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 32.71
-              }
-            ]
-          },
-          {
-            "code": "AR",
-            "price": 32.71,
-            "localPrice": 34.99,
-            "currency": "USD",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 32.71
-              }
-            ]
-          },
-          {
-            "code": "US",
-            "price": 32.71,
-            "localPrice": 34.99,
-            "currency": "USD",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 32.71
-              }
-            ]
-          },
-          {
-            "code": "PL",
-            "price": 34.77,
-            "localPrice": 153.93,
-            "currency": "PLN",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 34.77
-              }
-            ]
-          },
-          {
-            "code": "DE",
-            "price": 34.99,
-            "localPrice": 34.99,
-            "currency": "EUR",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 34.99
+                "p": 14.4
               }
             ]
           },
           {
             "code": "KZ",
-            "price": 35.85,
-            "localPrice": 17499,
+            "price": 17.58,
+            "localPrice": 8579,
             "currency": "KZT",
             "shop": "Steam",
             "shops": [
               {
                 "s": "Steam",
-                "p": 35.85
+                "p": 17.58
+              }
+            ]
+          },
+          {
+            "code": "CL",
+            "price": 19.17,
+            "localPrice": 20789,
+            "currency": "CLP",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 19.17
+              }
+            ]
+          },
+          {
+            "code": "UA",
+            "price": 20.59,
+            "localPrice": 989,
+            "currency": "UAH",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 20.59
+              }
+            ]
+          },
+          {
+            "code": "BR",
+            "price": 20.74,
+            "localPrice": 125.36,
+            "currency": "BRL",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 20.74
+              }
+            ]
+          },
+          {
+            "code": "TR",
+            "price": 21.58,
+            "localPrice": 23.09,
+            "currency": "USD",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 21.58
+              }
+            ]
+          },
+          {
+            "code": "AR",
+            "price": 21.58,
+            "localPrice": 23.09,
+            "currency": "USD",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 21.58
+              }
+            ]
+          },
+          {
+            "code": "US",
+            "price": 21.58,
+            "localPrice": 23.09,
+            "currency": "USD",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 21.58
+              }
+            ]
+          },
+          {
+            "code": "PL",
+            "price": 22.29,
+            "localPrice": 98.67,
+            "currency": "PLN",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 22.29
+              }
+            ]
+          },
+          {
+            "code": "ZA",
+            "price": 22.58,
+            "localPrice": 428.67,
+            "currency": "ZAR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 22.58
+              }
+            ]
+          },
+          {
+            "code": "DE",
+            "price": 23.09,
+            "localPrice": 23.09,
+            "currency": "EUR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 23.09
               }
             ]
           },
           {
             "code": "CO",
-            "price": 38.47,
-            "localPrice": 139999,
+            "price": 26.29,
+            "localPrice": 95667,
             "currency": "COP",
             "shop": "Steam",
             "shops": [
               {
                 "s": "Steam",
-                "p": 38.47
+                "p": 26.29
               }
             ]
           }
@@ -10193,342 +10623,1214 @@ window.GAMES_DATA = [
         "label": "Standard"
       },
       {
-        "id": 1303300,
-        "name": "STAR WARS Zero Company™ Deluxe Edition",
+        "id": 1278740,
+        "name": "Borderlands 4 Deluxe Edition",
         "countries": [
           {
-            "code": "IN",
-            "price": 21.12,
-            "localPrice": 2099,
-            "currency": "INR",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 21.12
-              }
-            ]
-          },
-          {
             "code": "ID",
-            "price": 23.4,
-            "localPrice": 461300,
+            "price": 18.24,
+            "localPrice": 359700,
             "currency": "IDR",
             "shop": "Steam",
             "shops": [
               {
                 "s": "Steam",
-                "p": 23.4
+                "p": 18.24
               }
             ]
           },
           {
-            "code": "VN",
-            "price": 25.22,
-            "localPrice": 699500,
-            "currency": "VND",
+            "code": "IN",
+            "price": 18.92,
+            "localPrice": 1880,
+            "currency": "INR",
             "shop": "Steam",
             "shops": [
               {
                 "s": "Steam",
-                "p": 25.22
-              }
-            ]
-          },
-          {
-            "code": "BR",
-            "price": 28.84,
-            "localPrice": 174.3,
-            "currency": "BRL",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 28.84
-              }
-            ]
-          },
-          {
-            "code": "UA",
-            "price": 29.12,
-            "localPrice": 1399,
-            "currency": "UAH",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 29.12
+                "p": 18.92
               }
             ]
           },
           {
             "code": "PH",
-            "price": 30.63,
-            "localPrice": 2099.3,
+            "price": 19.02,
+            "localPrice": 1303.5,
             "currency": "PHP",
             "shop": "Steam",
             "shops": [
               {
                 "s": "Steam",
-                "p": 30.63
+                "p": 19.02
               }
             ]
           },
           {
-            "code": "CL",
-            "price": 34.78,
-            "localPrice": 37730,
-            "currency": "CLP",
+            "code": "VN",
+            "price": 20.82,
+            "localPrice": 577500,
+            "currency": "VND",
             "shop": "Steam",
             "shops": [
               {
                 "s": "Steam",
-                "p": 34.78
-              }
-            ]
-          },
-          {
-            "code": "ZA",
-            "price": 36.87,
-            "localPrice": 699.96,
-            "currency": "ZAR",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 36.87
-              }
-            ]
-          },
-          {
-            "code": "TR",
-            "price": 39.25,
-            "localPrice": 41.99,
-            "currency": "USD",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 39.25
-              }
-            ]
-          },
-          {
-            "code": "AR",
-            "price": 39.25,
-            "localPrice": 41.99,
-            "currency": "USD",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 39.25
-              }
-            ]
-          },
-          {
-            "code": "US",
-            "price": 39.25,
-            "localPrice": 41.99,
-            "currency": "USD",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 39.25
-              }
-            ]
-          },
-          {
-            "code": "DE",
-            "price": 41.99,
-            "localPrice": 41.99,
-            "currency": "EUR",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 41.99
-              }
-            ]
-          },
-          {
-            "code": "PL",
-            "price": 42.68,
-            "localPrice": 188.93,
-            "currency": "PLN",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 42.68
+                "p": 20.82
               }
             ]
           },
           {
             "code": "KZ",
-            "price": 43.02,
-            "localPrice": 20999,
+            "price": 25.01,
+            "localPrice": 12209,
             "currency": "KZT",
             "shop": "Steam",
             "shops": [
               {
                 "s": "Steam",
-                "p": 43.02
+                "p": 25.01
+              }
+            ]
+          },
+          {
+            "code": "BR",
+            "price": 27.29,
+            "localPrice": 164.96,
+            "currency": "BRL",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 27.29
+              }
+            ]
+          },
+          {
+            "code": "CL",
+            "price": 27.38,
+            "localPrice": 29699,
+            "currency": "CLP",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 27.38
+              }
+            ]
+          },
+          {
+            "code": "UA",
+            "price": 29.51,
+            "localPrice": 1418,
+            "currency": "UAH",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 29.51
+              }
+            ]
+          },
+          {
+            "code": "TR",
+            "price": 30.84,
+            "localPrice": 32.99,
+            "currency": "USD",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 30.84
+              }
+            ]
+          },
+          {
+            "code": "AR",
+            "price": 30.84,
+            "localPrice": 32.99,
+            "currency": "USD",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 30.84
+              }
+            ]
+          },
+          {
+            "code": "US",
+            "price": 30.84,
+            "localPrice": 32.99,
+            "currency": "USD",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 30.84
+              }
+            ]
+          },
+          {
+            "code": "PL",
+            "price": 31.98,
+            "localPrice": 141.57,
+            "currency": "PLN",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 31.98
+              }
+            ]
+          },
+          {
+            "code": "DE",
+            "price": 32.99,
+            "localPrice": 32.99,
+            "currency": "EUR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 32.99
+              }
+            ]
+          },
+          {
+            "code": "ZA",
+            "price": 33.01,
+            "localPrice": 626.67,
+            "currency": "ZAR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 33.01
               }
             ]
           },
           {
             "code": "CO",
-            "price": 46.16,
-            "localPrice": 167999,
+            "price": 37.53,
+            "localPrice": 136587,
             "currency": "COP",
             "shop": "Steam",
             "shops": [
               {
                 "s": "Steam",
-                "p": 46.16
+                "p": 37.53
               }
             ]
           }
         ],
         "label": "Deluxe Edition"
+      },
+      {
+        "id": 1278742,
+        "name": "Borderlands 4 Super Deluxe Edition",
+        "countries": [
+          {
+            "code": "PH",
+            "price": 24.7,
+            "localPrice": 1692.9,
+            "currency": "PHP",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 24.7
+              }
+            ]
+          },
+          {
+            "code": "IN",
+            "price": 24.9,
+            "localPrice": 2474,
+            "currency": "INR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 24.9
+              }
+            ]
+          },
+          {
+            "code": "ID",
+            "price": 26.11,
+            "localPrice": 514800,
+            "currency": "IDR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 26.11
+              }
+            ]
+          },
+          {
+            "code": "VN",
+            "price": 27.01,
+            "localPrice": 749000,
+            "currency": "VND",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 27.01
+              }
+            ]
+          },
+          {
+            "code": "KZ",
+            "price": 32.45,
+            "localPrice": 15839,
+            "currency": "KZT",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 32.45
+              }
+            ]
+          },
+          {
+            "code": "BR",
+            "price": 35.48,
+            "localPrice": 214.46,
+            "currency": "BRL",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 35.48
+              }
+            ]
+          },
+          {
+            "code": "CL",
+            "price": 35.9,
+            "localPrice": 38939,
+            "currency": "CLP",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 35.9
+              }
+            ]
+          },
+          {
+            "code": "UA",
+            "price": 38.44,
+            "localPrice": 1847,
+            "currency": "UAH",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 38.44
+              }
+            ]
+          },
+          {
+            "code": "PL",
+            "price": 39.44,
+            "localPrice": 174.57,
+            "currency": "PLN",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 39.44
+              }
+            ]
+          },
+          {
+            "code": "TR",
+            "price": 40.09,
+            "localPrice": 42.89,
+            "currency": "USD",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 40.09
+              }
+            ]
+          },
+          {
+            "code": "AR",
+            "price": 40.09,
+            "localPrice": 42.89,
+            "currency": "USD",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 40.09
+              }
+            ]
+          },
+          {
+            "code": "US",
+            "price": 40.09,
+            "localPrice": 42.89,
+            "currency": "USD",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 40.09
+              }
+            ]
+          },
+          {
+            "code": "DE",
+            "price": 42.89,
+            "localPrice": 42.89,
+            "currency": "EUR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 42.89
+              }
+            ]
+          },
+          {
+            "code": "ZA",
+            "price": 43.44,
+            "localPrice": 824.67,
+            "currency": "ZAR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 43.44
+              }
+            ]
+          },
+          {
+            "code": "CO",
+            "price": 48.77,
+            "localPrice": 177507,
+            "currency": "COP",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 48.77
+              }
+            ]
+          }
+        ],
+        "label": "Super Deluxe Edition"
       }
     ]
   },
   {
-    "appid": 553850,
-    "title": "HELLDIVERS™ 2",
-    "genre": "Action",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/eac1006e35fa0c190c7393a5d2d5739cdc63e464/header_german.jpg?t=1796723888",
-    "emoji": "🎯",
-    "color": "#36d399",
-    "base": 30.7,
-    "disc": -39,
+    "appid": 3219030,
+    "title": "Planet Zoo 2",
+    "genre": "Simulationen",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3219030/a5131aa4b84d04a55e3b9c561d7c886cc22bbe1c/header.jpg?t=1796056795",
+    "emoji": "🎮",
+    "color": "#f472b6",
+    "base": 39.99,
+    "disc": -57,
     "countries": [
       {
-        "code": "UA",
-        "price": 18.71,
-        "localPrice": 899,
-        "currency": "UAH",
-        "discount": 25,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 18.71
-          }
-        ]
-      },
-      {
-        "code": "IN",
-        "price": 18.86,
-        "localPrice": 1874,
-        "currency": "INR",
-        "discount": 25,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 18.86
-          }
-        ]
-      },
-      {
-        "code": "CL",
-        "price": 19.36,
-        "localPrice": 21000,
-        "currency": "CLP",
-        "discount": 25,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 19.36
-          }
-        ]
-      },
-      {
-        "code": "PH",
-        "price": 21.78,
-        "localPrice": 1492.5,
-        "currency": "PHP",
-        "discount": 25,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 21.78
-          }
-        ]
-      },
-      {
-        "code": "ID",
-        "price": 22.02,
-        "localPrice": 434250,
-        "currency": "IDR",
-        "discount": 25,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 22.02
-          }
-        ]
-      },
-      {
-        "code": "BR",
-        "price": 24.76,
-        "localPrice": 149.62,
-        "currency": "BRL",
-        "discount": 25,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 24.76
-          }
-        ]
-      },
-      {
-        "code": "KZ",
-        "price": 25.73,
-        "localPrice": 12561,
-        "currency": "KZT",
-        "discount": 25,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 25.73
-          }
-        ]
-      },
-      {
         "code": "TR",
-        "price": 28.03,
-        "localPrice": 29.99,
+        "price": 17.19,
+        "localPrice": 18.39,
         "currency": "USD",
-        "discount": 25,
+        "discount": 20,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 28.03
+            "p": 17.19
           }
         ]
       },
       {
         "code": "AR",
-        "price": 28.03,
-        "localPrice": 29.99,
+        "price": 17.19,
+        "localPrice": 18.39,
         "currency": "USD",
-        "discount": 25,
+        "discount": 20,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 28.03
+            "p": 17.19
+          }
+        ]
+      },
+      {
+        "code": "UA",
+        "price": 19.07,
+        "localPrice": 916,
+        "currency": "UAH",
+        "discount": 20,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 19.07
+          }
+        ]
+      },
+      {
+        "code": "ID",
+        "price": 19.88,
+        "localPrice": 391999,
+        "currency": "IDR",
+        "discount": 20,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 19.88
+          }
+        ]
+      },
+      {
+        "code": "IN",
+        "price": 20.52,
+        "localPrice": 2039,
+        "currency": "INR",
+        "discount": 20,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 20.52
+          }
+        ]
+      },
+      {
+        "code": "BR",
+        "price": 20.52,
+        "localPrice": 123.99,
+        "currency": "BRL",
+        "discount": 20,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 20.52
+          }
+        ]
+      },
+      {
+        "code": "VN",
+        "price": 23.08,
+        "localPrice": 640000,
+        "currency": "VND",
+        "discount": 20,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 23.08
+          }
+        ]
+      },
+      {
+        "code": "PH",
+        "price": 23.34,
+        "localPrice": 1599.2,
+        "currency": "PHP",
+        "discount": 20,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 23.34
+          }
+        ]
+      },
+      {
+        "code": "CL",
+        "price": 25.37,
+        "localPrice": 27519,
+        "currency": "CLP",
+        "discount": 20,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 25.37
+          }
+        ]
+      },
+      {
+        "code": "KZ",
+        "price": 28.52,
+        "localPrice": 13920,
+        "currency": "KZT",
+        "discount": 20,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 28.52
+          }
+        ]
+      },
+      {
+        "code": "ZA",
+        "price": 31.18,
+        "localPrice": 591.99,
+        "currency": "ZAR",
+        "discount": 20,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 31.18
+          }
+        ]
+      },
+      {
+        "code": "CO",
+        "price": 33.85,
+        "localPrice": 123199,
+        "currency": "COP",
+        "discount": 20,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 33.85
+          }
+        ]
+      },
+      {
+        "code": "US",
+        "price": 37.38,
+        "localPrice": 39.99,
+        "currency": "USD",
+        "discount": 20,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 37.38
+          }
+        ]
+      },
+      {
+        "code": "PL",
+        "price": 38.85,
+        "localPrice": 171.99,
+        "currency": "PLN",
+        "discount": 20,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 38.85
+          }
+        ]
+      },
+      {
+        "code": "DE",
+        "price": 39.99,
+        "localPrice": 39.99,
+        "currency": "EUR",
+        "discount": 20,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 39.99
+          }
+        ]
+      }
+    ],
+    "editions": [
+      {
+        "id": 1141182,
+        "name": "Planet Zoo 2",
+        "countries": [
+          {
+            "code": "TR",
+            "price": 17.19,
+            "localPrice": 18.39,
+            "currency": "USD",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 17.19
+              }
+            ]
+          },
+          {
+            "code": "AR",
+            "price": 17.19,
+            "localPrice": 18.39,
+            "currency": "USD",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 17.19
+              }
+            ]
+          },
+          {
+            "code": "UA",
+            "price": 19.07,
+            "localPrice": 916,
+            "currency": "UAH",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 19.07
+              }
+            ]
+          },
+          {
+            "code": "ID",
+            "price": 19.88,
+            "localPrice": 391999,
+            "currency": "IDR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 19.88
+              }
+            ]
+          },
+          {
+            "code": "IN",
+            "price": 20.52,
+            "localPrice": 2039,
+            "currency": "INR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 20.52
+              }
+            ]
+          },
+          {
+            "code": "BR",
+            "price": 20.52,
+            "localPrice": 123.99,
+            "currency": "BRL",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 20.52
+              }
+            ]
+          },
+          {
+            "code": "VN",
+            "price": 23.08,
+            "localPrice": 640000,
+            "currency": "VND",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 23.08
+              }
+            ]
+          },
+          {
+            "code": "PH",
+            "price": 23.34,
+            "localPrice": 1599.2,
+            "currency": "PHP",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 23.34
+              }
+            ]
+          },
+          {
+            "code": "CL",
+            "price": 25.37,
+            "localPrice": 27519,
+            "currency": "CLP",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 25.37
+              }
+            ]
+          },
+          {
+            "code": "KZ",
+            "price": 28.52,
+            "localPrice": 13920,
+            "currency": "KZT",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 28.52
+              }
+            ]
+          },
+          {
+            "code": "ZA",
+            "price": 31.18,
+            "localPrice": 591.99,
+            "currency": "ZAR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 31.18
+              }
+            ]
+          },
+          {
+            "code": "CO",
+            "price": 33.85,
+            "localPrice": 123199,
+            "currency": "COP",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 33.85
+              }
+            ]
+          },
+          {
+            "code": "US",
+            "price": 37.38,
+            "localPrice": 39.99,
+            "currency": "USD",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 37.38
+              }
+            ]
+          },
+          {
+            "code": "PL",
+            "price": 38.85,
+            "localPrice": 171.99,
+            "currency": "PLN",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 38.85
+              }
+            ]
+          },
+          {
+            "code": "DE",
+            "price": 39.99,
+            "localPrice": 39.99,
+            "currency": "EUR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 39.99
+              }
+            ]
+          }
+        ],
+        "label": "Standard"
+      },
+      {
+        "id": 1646791,
+        "name": "Planet Zoo 2: Deluxe Edition",
+        "countries": [
+          {
+            "code": "TR",
+            "price": 22.42,
+            "localPrice": 23.99,
+            "currency": "USD",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 22.42
+              }
+            ]
+          },
+          {
+            "code": "AR",
+            "price": 22.42,
+            "localPrice": 23.99,
+            "currency": "USD",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 22.42
+              }
+            ]
+          },
+          {
+            "code": "UA",
+            "price": 24.89,
+            "localPrice": 1196,
+            "currency": "UAH",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 24.89
+              }
+            ]
+          },
+          {
+            "code": "IN",
+            "price": 25.95,
+            "localPrice": 2579,
+            "currency": "INR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 25.95
+              }
+            ]
+          },
+          {
+            "code": "ID",
+            "price": 25.97,
+            "localPrice": 511999,
+            "currency": "IDR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 25.97
+              }
+            ]
+          },
+          {
+            "code": "BR",
+            "price": 26.47,
+            "localPrice": 159.99,
+            "currency": "BRL",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 26.47
+              }
+            ]
+          },
+          {
+            "code": "VN",
+            "price": 30,
+            "localPrice": 832000,
+            "currency": "VND",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 30
+              }
+            ]
+          },
+          {
+            "code": "PH",
+            "price": 30.34,
+            "localPrice": 2079.2,
+            "currency": "PHP",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 30.34
+              }
+            ]
+          },
+          {
+            "code": "CL",
+            "price": 32.74,
+            "localPrice": 35519,
+            "currency": "CLP",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 32.74
+              }
+            ]
+          },
+          {
+            "code": "KZ",
+            "price": 37.7,
+            "localPrice": 18400,
+            "currency": "KZT",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 37.7
+              }
+            ]
+          },
+          {
+            "code": "ZA",
+            "price": 40.45,
+            "localPrice": 767.99,
+            "currency": "ZAR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 40.45
+              }
+            ]
+          },
+          {
+            "code": "CO",
+            "price": 44.62,
+            "localPrice": 162399,
+            "currency": "COP",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 44.62
+              }
+            ]
+          },
+          {
+            "code": "US",
+            "price": 48.6,
+            "localPrice": 51.99,
+            "currency": "USD",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 48.6
+              }
+            ]
+          },
+          {
+            "code": "PL",
+            "price": 50.6,
+            "localPrice": 223.99,
+            "currency": "PLN",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 50.6
+              }
+            ]
+          },
+          {
+            "code": "DE",
+            "price": 51.99,
+            "localPrice": 51.99,
+            "currency": "EUR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 51.99
+              }
+            ]
+          }
+        ],
+        "label": ": Deluxe Edition"
+      }
+    ]
+  },
+  {
+    "appid": 2958130,
+    "title": "Jurassic World Evolution 3",
+    "genre": "Simulationen",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/df39f8c59232633e8e01ab63313b095402bdd0d5/header.jpg?t=1796728966",
+    "emoji": "🎮",
+    "color": "#36d399",
+    "base": 31.06,
+    "disc": -52,
+    "countries": [
+      {
+        "code": "TR",
+        "price": 14.95,
+        "localPrice": 15.99,
+        "currency": "USD",
+        "discount": 50,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 14.95
+          }
+        ]
+      },
+      {
+        "code": "AR",
+        "price": 14.95,
+        "localPrice": 15.99,
+        "currency": "USD",
+        "discount": 50,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 14.95
+          }
+        ]
+      },
+      {
+        "code": "IN",
+        "price": 14.96,
+        "localPrice": 1487,
+        "currency": "INR",
+        "discount": 50,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 14.96
+          }
+        ]
+      },
+      {
+        "code": "UA",
+        "price": 15.09,
+        "localPrice": 725,
+        "currency": "UAH",
+        "discount": 50,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 15.09
+          }
+        ]
+      },
+      {
+        "code": "ID",
+        "price": 15.98,
+        "localPrice": 314999,
+        "currency": "IDR",
+        "discount": 50,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 15.98
+          }
+        ]
+      },
+      {
+        "code": "PH",
+        "price": 16.56,
+        "localPrice": 1135,
+        "currency": "PHP",
+        "discount": 50,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 16.56
+          }
+        ]
+      },
+      {
+        "code": "VN",
+        "price": 17.67,
+        "localPrice": 490000,
+        "currency": "VND",
+        "discount": 50,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 17.67
+          }
+        ]
+      },
+      {
+        "code": "CL",
+        "price": 18.39,
+        "localPrice": 19950,
+        "currency": "CLP",
+        "discount": 50,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 18.39
+          }
+        ]
+      },
+      {
+        "code": "KZ",
+        "price": 18.44,
+        "localPrice": 9000,
+        "currency": "KZT",
+        "discount": 50,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 18.44
+          }
+        ]
+      },
+      {
+        "code": "BR",
+        "price": 18.7,
+        "localPrice": 113,
+        "currency": "BRL",
+        "discount": 50,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 18.7
+          }
+        ]
+      },
+      {
+        "code": "ZA",
+        "price": 21.04,
+        "localPrice": 399.5,
+        "currency": "ZAR",
+        "discount": 50,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 21.04
+          }
+        ]
+      },
+      {
+        "code": "CO",
+        "price": 24.04,
+        "localPrice": 87500,
+        "currency": "COP",
+        "discount": 50,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 24.04
           }
         ]
       },
@@ -10537,40 +11839,12 @@ window.GAMES_DATA = [
         "price": 28.03,
         "localPrice": 29.99,
         "currency": "USD",
-        "discount": 25,
+        "discount": 50,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
             "p": 28.03
-          }
-        ]
-      },
-      {
-        "code": "ZA",
-        "price": 28.41,
-        "localPrice": 539.25,
-        "currency": "ZAR",
-        "discount": 25,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 28.41
-          }
-        ]
-      },
-      {
-        "code": "PL",
-        "price": 28.63,
-        "localPrice": 126.75,
-        "currency": "PLN",
-        "discount": 25,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 28.63
           }
         ]
       },
@@ -10579,7 +11853,7 @@ window.GAMES_DATA = [
         "price": 29.99,
         "localPrice": 29.99,
         "currency": "EUR",
-        "discount": 25,
+        "discount": 50,
         "shop": "Steam",
         "shops": [
           {
@@ -10589,462 +11863,424 @@ window.GAMES_DATA = [
         ]
       },
       {
-        "code": "CO",
-        "price": 30.7,
-        "localPrice": 111750,
-        "currency": "COP",
-        "discount": 25,
+        "code": "PL",
+        "price": 31.06,
+        "localPrice": 137.49,
+        "currency": "PLN",
+        "discount": 50,
         "shop": "Steam",
         "shops": [
           {
             "s": "Steam",
-            "p": 30.7
+            "p": 31.06
           }
         ]
       }
-    ]
-  },
-  {
-    "appid": 526870,
-    "title": "Satisfactory",
-    "genre": "Abenteuer",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/526870/header.jpg?t=1791192059",
-    "emoji": "🗺️",
-    "color": "#f472b6",
-    "base": 29.25,
-    "disc": -64,
-    "countries": [
+    ],
+    "editions": [
       {
-        "code": "ID",
-        "price": 10.65,
-        "localPrice": 209999,
-        "currency": "IDR",
-        "discount": 30,
-        "shop": "Steam",
-        "shops": [
+        "id": 1053151,
+        "name": "Jurassic World Evolution 3",
+        "countries": [
           {
-            "s": "Steam",
-            "p": 10.65
+            "code": "TR",
+            "price": 14.95,
+            "localPrice": 15.99,
+            "currency": "USD",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 14.95
+              }
+            ]
+          },
+          {
+            "code": "AR",
+            "price": 14.95,
+            "localPrice": 15.99,
+            "currency": "USD",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 14.95
+              }
+            ]
+          },
+          {
+            "code": "IN",
+            "price": 14.96,
+            "localPrice": 1487,
+            "currency": "INR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 14.96
+              }
+            ]
+          },
+          {
+            "code": "UA",
+            "price": 15.09,
+            "localPrice": 725,
+            "currency": "UAH",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 15.09
+              }
+            ]
+          },
+          {
+            "code": "ID",
+            "price": 15.98,
+            "localPrice": 314999,
+            "currency": "IDR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 15.98
+              }
+            ]
+          },
+          {
+            "code": "PH",
+            "price": 16.56,
+            "localPrice": 1135,
+            "currency": "PHP",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 16.56
+              }
+            ]
+          },
+          {
+            "code": "VN",
+            "price": 17.67,
+            "localPrice": 490000,
+            "currency": "VND",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 17.67
+              }
+            ]
+          },
+          {
+            "code": "CL",
+            "price": 18.39,
+            "localPrice": 19950,
+            "currency": "CLP",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 18.39
+              }
+            ]
+          },
+          {
+            "code": "KZ",
+            "price": 18.44,
+            "localPrice": 9000,
+            "currency": "KZT",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 18.44
+              }
+            ]
+          },
+          {
+            "code": "BR",
+            "price": 18.7,
+            "localPrice": 113,
+            "currency": "BRL",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 18.7
+              }
+            ]
+          },
+          {
+            "code": "ZA",
+            "price": 21.04,
+            "localPrice": 399.5,
+            "currency": "ZAR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 21.04
+              }
+            ]
+          },
+          {
+            "code": "CO",
+            "price": 24.04,
+            "localPrice": 87500,
+            "currency": "COP",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 24.04
+              }
+            ]
+          },
+          {
+            "code": "US",
+            "price": 28.03,
+            "localPrice": 29.99,
+            "currency": "USD",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 28.03
+              }
+            ]
+          },
+          {
+            "code": "DE",
+            "price": 29.99,
+            "localPrice": 29.99,
+            "currency": "EUR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 29.99
+              }
+            ]
+          },
+          {
+            "code": "PL",
+            "price": 31.06,
+            "localPrice": 137.49,
+            "currency": "PLN",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 31.06
+              }
+            ]
           }
-        ]
+        ],
+        "label": "Standard"
       },
       {
-        "code": "UA",
-        "price": 10.78,
-        "localPrice": 518,
-        "currency": "UAH",
-        "discount": 30,
-        "shop": "Steam",
-        "shops": [
+        "id": 1291163,
+        "name": "Jurassic World Evolution 3: Deluxe Edition",
+        "countries": [
           {
-            "s": "Steam",
-            "p": 10.78
-          }
-        ]
-      },
-      {
-        "code": "PH",
-        "price": 11.24,
-        "localPrice": 770,
-        "currency": "PHP",
-        "discount": 30,
-        "shop": "Steam",
-        "shops": [
+            "code": "UA",
+            "price": 18.46,
+            "localPrice": 887,
+            "currency": "UAH",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 18.46
+              }
+            ]
+          },
           {
-            "s": "Steam",
-            "p": 11.24
-          }
-        ]
-      },
-      {
-        "code": "IN",
-        "price": 11.27,
-        "localPrice": 1120,
-        "currency": "INR",
-        "discount": 30,
-        "shop": "Steam",
-        "shops": [
+            "code": "TR",
+            "price": 18.69,
+            "localPrice": 19.99,
+            "currency": "USD",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 18.69
+              }
+            ]
+          },
           {
-            "s": "Steam",
-            "p": 11.27
-          }
-        ]
-      },
-      {
-        "code": "VN",
-        "price": 11.86,
-        "localPrice": 329000,
-        "currency": "VND",
-        "discount": 30,
-        "shop": "Steam",
-        "shops": [
+            "code": "AR",
+            "price": 18.69,
+            "localPrice": 19.99,
+            "currency": "USD",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 18.69
+              }
+            ]
+          },
           {
-            "s": "Steam",
-            "p": 11.86
-          }
-        ]
-      },
-      {
-        "code": "ZA",
-        "price": 12.17,
-        "localPrice": 231,
-        "currency": "ZAR",
-        "discount": 30,
-        "shop": "Steam",
-        "shops": [
+            "code": "IN",
+            "price": 18.74,
+            "localPrice": 1862,
+            "currency": "INR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 18.74
+              }
+            ]
+          },
           {
-            "s": "Steam",
-            "p": 12.17
-          }
-        ]
-      },
-      {
-        "code": "CL",
-        "price": 12.26,
-        "localPrice": 13300,
-        "currency": "CLP",
-        "discount": 30,
-        "shop": "Steam",
-        "shops": [
+            "code": "ID",
+            "price": 20.03,
+            "localPrice": 394999,
+            "currency": "IDR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 20.03
+              }
+            ]
+          },
           {
-            "s": "Steam",
-            "p": 12.26
-          }
-        ]
-      },
-      {
-        "code": "TR",
-        "price": 12.42,
-        "localPrice": 13.29,
-        "currency": "USD",
-        "discount": 30,
-        "shop": "Steam",
-        "shops": [
+            "code": "PH",
+            "price": 20.94,
+            "localPrice": 1435,
+            "currency": "PHP",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 20.94
+              }
+            ]
+          },
           {
-            "s": "Steam",
-            "p": 12.42
-          }
-        ]
-      },
-      {
-        "code": "AR",
-        "price": 12.42,
-        "localPrice": 13.29,
-        "currency": "USD",
-        "discount": 30,
-        "shop": "Steam",
-        "shops": [
+            "code": "VN",
+            "price": 21.99,
+            "localPrice": 610000,
+            "currency": "VND",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 21.99
+              }
+            ]
+          },
           {
-            "s": "Steam",
-            "p": 12.42
-          }
-        ]
-      },
-      {
-        "code": "BR",
-        "price": 12.51,
-        "localPrice": 75.59,
-        "currency": "BRL",
-        "discount": 30,
-        "shop": "Steam",
-        "shops": [
+            "code": "CL",
+            "price": 23,
+            "localPrice": 24950,
+            "currency": "CLP",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 23
+              }
+            ]
+          },
           {
-            "s": "Steam",
-            "p": 12.51
-          }
-        ]
-      },
-      {
-        "code": "KZ",
-        "price": 13.34,
-        "localPrice": 6510,
-        "currency": "KZT",
-        "discount": 30,
-        "shop": "Steam",
-        "shops": [
+            "code": "KZ",
+            "price": 23.05,
+            "localPrice": 11250,
+            "currency": "KZT",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 23.05
+              }
+            ]
+          },
           {
-            "s": "Steam",
-            "p": 13.34
-          }
-        ]
-      },
-      {
-        "code": "CO",
-        "price": 16.54,
-        "localPrice": 60200,
-        "currency": "COP",
-        "discount": 30,
-        "shop": "Steam",
-        "shops": [
+            "code": "BR",
+            "price": 23.66,
+            "localPrice": 143,
+            "currency": "BRL",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 23.66
+              }
+            ]
+          },
           {
-            "s": "Steam",
-            "p": 16.54
-          }
-        ]
-      },
-      {
-        "code": "US",
-        "price": 26.16,
-        "localPrice": 27.99,
-        "currency": "USD",
-        "discount": 30,
-        "shop": "Steam",
-        "shops": [
+            "code": "ZA",
+            "price": 26.31,
+            "localPrice": 499.5,
+            "currency": "ZAR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 26.31
+              }
+            ]
+          },
           {
-            "s": "Steam",
-            "p": 26.16
-          }
-        ]
-      },
-      {
-        "code": "DE",
-        "price": 27.29,
-        "localPrice": 27.29,
-        "currency": "EUR",
-        "discount": 30,
-        "shop": "Steam",
-        "shops": [
+            "code": "CO",
+            "price": 29.54,
+            "localPrice": 107500,
+            "currency": "COP",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 29.54
+              }
+            ]
+          },
           {
-            "s": "Steam",
-            "p": 27.29
-          }
-        ]
-      },
-      {
-        "code": "PL",
-        "price": 29.25,
-        "localPrice": 129.49,
-        "currency": "PLN",
-        "discount": 30,
-        "shop": "Steam",
-        "shops": [
+            "code": "US",
+            "price": 35.04,
+            "localPrice": 37.49,
+            "currency": "USD",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 35.04
+              }
+            ]
+          },
           {
-            "s": "Steam",
-            "p": 29.25
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "appid": 5458210,
-    "title": "How They Built the Pyramids",
-    "genre": "Gelegenheitsspiele",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458210/599d916ffb86b5b08f77205dff6b762d4a9ed836/header.jpg?t=1796980171",
-    "emoji": "🎲",
-    "color": "#36d399",
-    "base": 4.34,
-    "disc": -48,
-    "countries": [
-      {
-        "code": "ID",
-        "price": 2.24,
-        "localPrice": 44249,
-        "currency": "IDR",
-        "discount": 25,
-        "shop": "Steam",
-        "shops": [
+            "code": "DE",
+            "price": 37.49,
+            "localPrice": 37.49,
+            "currency": "EUR",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 37.49
+              }
+            ]
+          },
           {
-            "s": "Steam",
-            "p": 2.24
+            "code": "PL",
+            "price": 39.19,
+            "localPrice": 173.49,
+            "currency": "PLN",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 39.19
+              }
+            ]
           }
-        ]
-      },
-      {
-        "code": "VN",
-        "price": 2.29,
-        "localPrice": 63500,
-        "currency": "VND",
-        "discount": 25,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 2.29
-          }
-        ]
-      },
-      {
-        "code": "PH",
-        "price": 2.29,
-        "localPrice": 156.75,
-        "currency": "PHP",
-        "discount": 25,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 2.29
-          }
-        ]
-      },
-      {
-        "code": "UA",
-        "price": 2.33,
-        "localPrice": 112,
-        "currency": "UAH",
-        "discount": 25,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 2.33
-          }
-        ]
-      },
-      {
-        "code": "ZA",
-        "price": 2.33,
-        "localPrice": 44.24,
-        "currency": "ZAR",
-        "discount": 25,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 2.33
-          }
-        ]
-      },
-      {
-        "code": "IN",
-        "price": 2.41,
-        "localPrice": 239,
-        "currency": "INR",
-        "discount": 25,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 2.41
-          }
-        ]
-      },
-      {
-        "code": "AR",
-        "price": 2.58,
-        "localPrice": 2.76,
-        "currency": "USD",
-        "discount": 25,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 2.58
-          }
-        ]
-      },
-      {
-        "code": "BR",
-        "price": 2.67,
-        "localPrice": 16.11,
-        "currency": "BRL",
-        "discount": 25,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 2.67
-          }
-        ]
-      },
-      {
-        "code": "KZ",
-        "price": 2.67,
-        "localPrice": 1305,
-        "currency": "KZT",
-        "discount": 25,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 2.67
-          }
-        ]
-      },
-      {
-        "code": "CL",
-        "price": 2.7,
-        "localPrice": 2924,
-        "currency": "CLP",
-        "discount": 25,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 2.7
-          }
-        ]
-      },
-      {
-        "code": "CO",
-        "price": 3.09,
-        "localPrice": 11249,
-        "currency": "COP",
-        "discount": 25,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 3.09
-          }
-        ]
-      },
-      {
-        "code": "TR",
-        "price": 3.14,
-        "localPrice": 3.36,
-        "currency": "USD",
-        "discount": 25,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 3.14
-          }
-        ]
-      },
-      {
-        "code": "PL",
-        "price": 4.06,
-        "localPrice": 17.99,
-        "currency": "PLN",
-        "discount": 25,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 4.06
-          }
-        ]
-      },
-      {
-        "code": "US",
-        "price": 4.2,
-        "localPrice": 4.49,
-        "currency": "USD",
-        "discount": 25,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 4.2
-          }
-        ]
-      },
-      {
-        "code": "DE",
-        "price": 4.34,
-        "localPrice": 4.34,
-        "currency": "EUR",
-        "discount": 25,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 4.34
-          }
-        ]
+        ],
+        "label": ": Deluxe Edition"
       }
     ]
   },
@@ -11277,8 +12513,8 @@ window.GAMES_DATA = [
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/394360/67bbd0057627fc2244793bcdd09260c2539499cf/header.jpg?t=1797594898",
     "emoji": "🎮",
     "color": "#4f8cff",
-    "base": 14.16,
-    "disc": -41,
+    "base": 14.99,
+    "disc": -44,
     "countries": [
       {
         "code": "UA",
@@ -11351,6 +12587,20 @@ window.GAMES_DATA = [
         ]
       },
       {
+        "code": "US",
+        "price": 14.01,
+        "localPrice": 14.99,
+        "currency": "USD",
+        "discount": 70,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 14.01
+          }
+        ]
+      },
+      {
         "code": "PL",
         "price": 14.16,
         "localPrice": 62.69,
@@ -11361,6 +12611,20 @@ window.GAMES_DATA = [
           {
             "s": "Steam",
             "p": 14.16
+          }
+        ]
+      },
+      {
+        "code": "DE",
+        "price": 14.99,
+        "localPrice": 14.99,
+        "currency": "EUR",
+        "discount": 70,
+        "shop": "Steam",
+        "shops": [
+          {
+            "s": "Steam",
+            "p": 14.99
           }
         ]
       }
@@ -11432,6 +12696,19 @@ window.GAMES_DATA = [
               {
                 "s": "Steam",
                 "p": 9.81
+              }
+            ]
+          },
+          {
+            "code": "US",
+            "price": 14.01,
+            "localPrice": 14.99,
+            "currency": "USD",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 14.01
               }
             ]
           },
@@ -11521,6 +12798,19 @@ window.GAMES_DATA = [
             ]
           },
           {
+            "code": "US",
+            "price": 16.82,
+            "localPrice": 17.99,
+            "currency": "USD",
+            "shop": "Steam",
+            "shops": [
+              {
+                "s": "Steam",
+                "p": 16.82
+              }
+            ]
+          },
+          {
             "code": "PL",
             "price": 17.01,
             "localPrice": 75.29,
@@ -11537,677 +12827,6 @@ window.GAMES_DATA = [
         "label": ": General Edition"
       }
     ]
-  },
-  {
-    "appid": 1285190,
-    "title": "Borderlands 4",
-    "genre": "Action",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285190/986a88d1b0e1420b00183def2a7034508353afa3/header.jpg?t=1795638417",
-    "emoji": "🎯",
-    "color": "#f472b6",
-    "base": 26.29,
-    "disc": -49,
-    "countries": [
-      {
-        "code": "ID",
-        "price": 13.37,
-        "localPrice": 263670,
-        "currency": "IDR",
-        "discount": 67,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 13.37
-          }
-        ]
-      },
-      {
-        "code": "PH",
-        "price": 14.06,
-        "localPrice": 963.6,
-        "currency": "PHP",
-        "discount": 67,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 14.06
-          }
-        ]
-      },
-      {
-        "code": "VN",
-        "price": 14.4,
-        "localPrice": 399500,
-        "currency": "VND",
-        "discount": 67,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 14.4
-          }
-        ]
-      },
-      {
-        "code": "KZ",
-        "price": 17.58,
-        "localPrice": 8579,
-        "currency": "KZT",
-        "discount": 67,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 17.58
-          }
-        ]
-      },
-      {
-        "code": "CL",
-        "price": 19.17,
-        "localPrice": 20789,
-        "currency": "CLP",
-        "discount": 67,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 19.17
-          }
-        ]
-      },
-      {
-        "code": "UA",
-        "price": 20.59,
-        "localPrice": 989,
-        "currency": "UAH",
-        "discount": 67,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 20.59
-          }
-        ]
-      },
-      {
-        "code": "BR",
-        "price": 20.74,
-        "localPrice": 125.36,
-        "currency": "BRL",
-        "discount": 67,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 20.74
-          }
-        ]
-      },
-      {
-        "code": "US",
-        "price": 21.58,
-        "localPrice": 23.09,
-        "currency": "USD",
-        "discount": 67,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 21.58
-          }
-        ]
-      },
-      {
-        "code": "PL",
-        "price": 22.29,
-        "localPrice": 98.67,
-        "currency": "PLN",
-        "discount": 67,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 22.29
-          }
-        ]
-      },
-      {
-        "code": "ZA",
-        "price": 22.58,
-        "localPrice": 428.67,
-        "currency": "ZAR",
-        "discount": 67,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 22.58
-          }
-        ]
-      },
-      {
-        "code": "DE",
-        "price": 23.09,
-        "localPrice": 23.09,
-        "currency": "EUR",
-        "discount": 67,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 23.09
-          }
-        ]
-      },
-      {
-        "code": "CO",
-        "price": 26.29,
-        "localPrice": 95667,
-        "currency": "COP",
-        "discount": 67,
-        "shop": "Steam",
-        "shops": [
-          {
-            "s": "Steam",
-            "p": 26.29
-          }
-        ]
-      }
-    ],
-    "editions": [
-      {
-        "id": 447947,
-        "name": "Borderlands 4",
-        "countries": [
-          {
-            "code": "ID",
-            "price": 13.37,
-            "localPrice": 263670,
-            "currency": "IDR",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 13.37
-              }
-            ]
-          },
-          {
-            "code": "PH",
-            "price": 14.06,
-            "localPrice": 963.6,
-            "currency": "PHP",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 14.06
-              }
-            ]
-          },
-          {
-            "code": "VN",
-            "price": 14.4,
-            "localPrice": 399500,
-            "currency": "VND",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 14.4
-              }
-            ]
-          },
-          {
-            "code": "KZ",
-            "price": 17.58,
-            "localPrice": 8579,
-            "currency": "KZT",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 17.58
-              }
-            ]
-          },
-          {
-            "code": "CL",
-            "price": 19.17,
-            "localPrice": 20789,
-            "currency": "CLP",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 19.17
-              }
-            ]
-          },
-          {
-            "code": "UA",
-            "price": 20.59,
-            "localPrice": 989,
-            "currency": "UAH",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 20.59
-              }
-            ]
-          },
-          {
-            "code": "BR",
-            "price": 20.74,
-            "localPrice": 125.36,
-            "currency": "BRL",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 20.74
-              }
-            ]
-          },
-          {
-            "code": "US",
-            "price": 21.58,
-            "localPrice": 23.09,
-            "currency": "USD",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 21.58
-              }
-            ]
-          },
-          {
-            "code": "PL",
-            "price": 22.29,
-            "localPrice": 98.67,
-            "currency": "PLN",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 22.29
-              }
-            ]
-          },
-          {
-            "code": "ZA",
-            "price": 22.58,
-            "localPrice": 428.67,
-            "currency": "ZAR",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 22.58
-              }
-            ]
-          },
-          {
-            "code": "DE",
-            "price": 23.09,
-            "localPrice": 23.09,
-            "currency": "EUR",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 23.09
-              }
-            ]
-          },
-          {
-            "code": "CO",
-            "price": 26.29,
-            "localPrice": 95667,
-            "currency": "COP",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 26.29
-              }
-            ]
-          }
-        ],
-        "label": "Standard"
-      },
-      {
-        "id": 1278740,
-        "name": "Borderlands 4 Deluxe Edition",
-        "countries": [
-          {
-            "code": "ID",
-            "price": 18.24,
-            "localPrice": 359700,
-            "currency": "IDR",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 18.24
-              }
-            ]
-          },
-          {
-            "code": "PH",
-            "price": 19.02,
-            "localPrice": 1303.5,
-            "currency": "PHP",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 19.02
-              }
-            ]
-          },
-          {
-            "code": "VN",
-            "price": 20.82,
-            "localPrice": 577500,
-            "currency": "VND",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 20.82
-              }
-            ]
-          },
-          {
-            "code": "KZ",
-            "price": 25.01,
-            "localPrice": 12209,
-            "currency": "KZT",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 25.01
-              }
-            ]
-          },
-          {
-            "code": "BR",
-            "price": 27.29,
-            "localPrice": 164.96,
-            "currency": "BRL",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 27.29
-              }
-            ]
-          },
-          {
-            "code": "CL",
-            "price": 27.38,
-            "localPrice": 29699,
-            "currency": "CLP",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 27.38
-              }
-            ]
-          },
-          {
-            "code": "UA",
-            "price": 29.51,
-            "localPrice": 1418,
-            "currency": "UAH",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 29.51
-              }
-            ]
-          },
-          {
-            "code": "US",
-            "price": 30.84,
-            "localPrice": 32.99,
-            "currency": "USD",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 30.84
-              }
-            ]
-          },
-          {
-            "code": "PL",
-            "price": 31.98,
-            "localPrice": 141.57,
-            "currency": "PLN",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 31.98
-              }
-            ]
-          },
-          {
-            "code": "DE",
-            "price": 32.99,
-            "localPrice": 32.99,
-            "currency": "EUR",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 32.99
-              }
-            ]
-          },
-          {
-            "code": "ZA",
-            "price": 33.01,
-            "localPrice": 626.67,
-            "currency": "ZAR",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 33.01
-              }
-            ]
-          },
-          {
-            "code": "CO",
-            "price": 37.53,
-            "localPrice": 136587,
-            "currency": "COP",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 37.53
-              }
-            ]
-          }
-        ],
-        "label": "Deluxe Edition"
-      },
-      {
-        "id": 1278742,
-        "name": "Borderlands 4 Super Deluxe Edition",
-        "countries": [
-          {
-            "code": "PH",
-            "price": 24.7,
-            "localPrice": 1692.9,
-            "currency": "PHP",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 24.7
-              }
-            ]
-          },
-          {
-            "code": "ID",
-            "price": 26.11,
-            "localPrice": 514800,
-            "currency": "IDR",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 26.11
-              }
-            ]
-          },
-          {
-            "code": "VN",
-            "price": 27.01,
-            "localPrice": 749000,
-            "currency": "VND",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 27.01
-              }
-            ]
-          },
-          {
-            "code": "KZ",
-            "price": 32.45,
-            "localPrice": 15839,
-            "currency": "KZT",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 32.45
-              }
-            ]
-          },
-          {
-            "code": "BR",
-            "price": 35.48,
-            "localPrice": 214.46,
-            "currency": "BRL",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 35.48
-              }
-            ]
-          },
-          {
-            "code": "CL",
-            "price": 35.9,
-            "localPrice": 38939,
-            "currency": "CLP",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 35.9
-              }
-            ]
-          },
-          {
-            "code": "UA",
-            "price": 38.44,
-            "localPrice": 1847,
-            "currency": "UAH",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 38.44
-              }
-            ]
-          },
-          {
-            "code": "PL",
-            "price": 39.44,
-            "localPrice": 174.57,
-            "currency": "PLN",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 39.44
-              }
-            ]
-          },
-          {
-            "code": "US",
-            "price": 40.09,
-            "localPrice": 42.89,
-            "currency": "USD",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 40.09
-              }
-            ]
-          },
-          {
-            "code": "DE",
-            "price": 42.89,
-            "localPrice": 42.89,
-            "currency": "EUR",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 42.89
-              }
-            ]
-          },
-          {
-            "code": "ZA",
-            "price": 43.44,
-            "localPrice": 824.67,
-            "currency": "ZAR",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 43.44
-              }
-            ]
-          },
-          {
-            "code": "CO",
-            "price": 48.77,
-            "localPrice": 177507,
-            "currency": "COP",
-            "shop": "Steam",
-            "shops": [
-              {
-                "s": "Steam",
-                "p": 48.77
-              }
-            ]
-          }
-        ],
-        "label": "Super Deluxe Edition"
-      }
-    ]
   }
 ];
-window.GAMES_GENERATED = "2026-12-28T04:49:03.112Z";
+window.GAMES_GENERATED = "2026-12-28T22:08:09.833Z";
